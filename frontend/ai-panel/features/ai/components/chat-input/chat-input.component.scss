@@ -1,0 +1,347 @@
+@use "colors" as *;
+@use "constants" as *;
+
+:host {
+  display: block;
+  width: 100%;
+
+  // Accent scale for the three chat modes. Kept as local design tokens rather than theme
+  // colors: they encode the "how much may the AI change" scale, which has no counterpart in
+  // _colors.scss. Everything else in this file uses the shared theme variables.
+  --ai-mode-read-accent: #{$subtitle-color};
+  --ai-mode-plan-accent: #1467ba;
+  --ai-mode-agent-accent: #b45309;
+}
+
+.wrapper {
+  --ai-mode-accent: var(--ai-mode-plan-accent);
+
+  position: relative;
+  width: 100%;
+
+  &[data-mode="read"] {
+    --ai-mode-accent: var(--ai-mode-read-accent);
+  }
+  &[data-mode="plan"] {
+    --ai-mode-accent: var(--ai-mode-plan-accent);
+  }
+  &[data-mode="agent"] {
+    --ai-mode-accent: var(--ai-mode-agent-accent);
+  }
+}
+
+.card {
+  position: relative;
+  background: $surface-color;
+  border: 1px solid color-mix(in oklab, var(--ai-mode-accent) 25%, #{$border-color-light});
+  border-radius: $border-radius;
+  box-shadow: 0 1px 2px rgba(17, 17, 17, 0.06);
+  transition:
+    border-color 180ms cubic-bezier(0.2, 0, 0, 1),
+    box-shadow 180ms cubic-bezier(0.2, 0, 0, 1);
+
+  &:focus-within {
+    border-color: var(--ai-mode-accent);
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--ai-mode-accent) 10%, transparent);
+  }
+}
+
+.wrapper.is-dragging .card,
+.wrapper.is-window-dragging:not(.is-dragging) .card {
+  border-color: var(--ai-mode-accent);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--ai-mode-accent) 12%, transparent);
+}
+
+.drop-overlay {
+  position: absolute;
+  inset: 0;
+  background: color-mix(in oklab, #{$surface-color} 92%, transparent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: var(--ai-mode-accent);
+  border-radius: $border-radius;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.attachments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 12px 0;
+}
+
+.attachment-error {
+  padding: 4px 12px 0;
+  font-size: $normal-font-size;
+  color: $negative-color;
+}
+
+.message-input {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  resize: none;
+  font: 400 16px/1.5 $global-font-family;
+  color: $on-surface-color;
+  padding: 10px 14px 6px;
+  min-height: 40px;
+  max-height: min(240px, 30vh);
+  overflow-y: auto;
+  scrollbar-width: thin;
+
+  &::placeholder {
+    color: $hint-color;
+  }
+
+  &:disabled {
+    color: $hint-color;
+    cursor: not-allowed;
+
+    &::placeholder {
+      color: $hint-color;
+      font-style: italic;
+    }
+  }
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $half-space;
+  gap: $half-space;
+}
+
+.toolbar-left,
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.toolbar-left {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.toolbar-right {
+  min-width: 0;
+}
+
+.icon-button {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  color: $subtitle-color;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition:
+    background 120ms,
+    color 120ms;
+
+  &:hover {
+    background: $secondary-background-color;
+    color: $on-surface-color;
+  }
+}
+
+.hidden-file-input {
+  display: none;
+}
+
+.divider {
+  width: 1px;
+  height: 20px;
+  background: $border-color-light;
+  margin: 0 $quarter-space;
+}
+
+.segment-group {
+  display: flex;
+  gap: 2px;
+  background: $secondary-background-color;
+  padding: 2px;
+  border-radius: 4px;
+}
+
+.segment-button {
+  contain: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px $half-space;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font: 500 13px/1 $global-font-family;
+  color: $subtitle-color;
+  border-radius: 3px;
+  transition:
+    background 120ms,
+    color 120ms,
+    box-shadow 120ms;
+
+  &:hover:not(:disabled) {
+    color: $on-surface-color;
+  }
+
+  &.is-on {
+    background: $surface-color;
+    color: var(--ai-mode-accent);
+    box-shadow:
+      0 1px 2px rgba(17, 17, 17, 0.06),
+      inset 0 0 0 1px color-mix(in oklab, var(--ai-mode-accent) 30%, transparent);
+  }
+}
+
+.model-wrapper {
+  position: relative;
+  display: flex;
+  min-width: 0;
+}
+
+.model-button {
+  contain: none;
+  display: inline-flex;
+  align-items: center;
+  gap: $quarter-space;
+  height: 28px;
+  padding: 0 6px;
+  background: $secondary-background-color;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  color: $on-surface-color;
+  font: 500 #{$normal-font-size}/1 $global-font-family;
+  min-width: 0;
+  overflow: hidden;
+  transition:
+    background 120ms,
+    border-color 120ms;
+
+  &:hover {
+    background: $border-color-light;
+  }
+
+  &.is-open {
+    background: $surface-color;
+    border-color: $border-color;
+  }
+
+  &.is-unavailable {
+    color: $hint-color;
+  }
+}
+
+.model-name {
+  min-width: 0;
+  max-width: 240px;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.model-button mm-icon {
+  flex: none;
+}
+
+.send-button {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  border: 0;
+  cursor: pointer;
+  background: var(--ai-mode-accent);
+  color: $surface-color;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition:
+    background 120ms,
+    transform 120ms,
+    filter 120ms;
+
+  &:hover:not(:disabled) {
+    filter: brightness(0.92);
+  }
+
+  &:active:not(:disabled) {
+    filter: brightness(0.82);
+  }
+
+  &:disabled {
+    background: $border-color-light;
+    color: $hint-color;
+    cursor: not-allowed;
+  }
+}
+
+.meta {
+  margin-top: 6px;
+  font: 400 #{$normal-font-size}/1.4 $global-font-family;
+  color: $subtitle-color;
+  display: flex;
+  align-items: center;
+  gap: $half-space;
+  padding: 0 $quarter-space;
+}
+
+.meta-mode {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: $subtitle-color;
+  font-weight: 500;
+}
+
+// Attachment chips (above textarea — muted, grey bg)
+.attachment-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: $quarter-space 6px $quarter-space $half-space;
+  background: $secondary-background-color;
+  border: 1px solid $border-color-light;
+  border-radius: 4px;
+  font: 400 #{$normal-font-size}/1.4 $global-font-family;
+  color: $on-surface-color;
+  max-width: 200px;
+}
+
+.attachment-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.attachment-remove-button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  border-radius: 3px;
+  color: $subtitle-color;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+
+  &:hover {
+    background: $border-color-light;
+    color: $on-surface-color;
+  }
+}

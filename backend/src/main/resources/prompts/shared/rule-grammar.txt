@@ -1,0 +1,243 @@
+RULE EXPRESSION GRAMMAR (Lisp-style S-expressions)
+
+EXECUTION MODEL — the language is purely declarative. A rule is not an
+instruction that runs or fires; it is a constraint that must hold in every
+valid configuration. All rules are in force simultaneously and continuously —
+rule order never matters, nothing executes in sequence, and no rule overrides
+another. (-> $c_v8_ : $c_red_) does not mean "when v8 gets selected, select
+red"; it means "no valid configuration contains v8 without red", enforced at
+all times. Contradictory rules make options unselectable or leave the model
+with no possible configuration. Every rule follows one schema: a truth-valued
+expression, a connecting operator, another truth-valued expression — there are
+no statements or commands, only conditions. Even (:= a : b) is such an
+expression ("a equals b"), which is why it only SETS a value as the right side
+of an implication (see ASSIGNMENT).
+
+Every rule is wrapped in parens. The general shape is:
+  (OPERATOR left : right)      for control rules and assignments
+  (OPERATOR op1 op2 ...)       for arithmetic expressions
+
+ELEMENT SIGILS — refer to a named element by sigil + underscore-wrapped name:
+  $v_<name>_    variable          (e.g. $v_horsepower_, $v_max_voltage_)
+  $c_<name>_    attribute / characteristic
+  $f_<name>_    feature
+  $d_<name>_    folder / directory
+  $p_<name>_    product
+  $m_<name>_    module
+  $b_<name>_    condition element (Bedingungselement)
+  $t_<name>_    text module
+Names contain letters (upper or lower case), digits, hyphens, and internal
+underscores — so element names like $c_1TB_, $c_8GB_, $v_USB-C_, $v_max_voltage_
+all lex correctly. The first and last character of the name must be a
+letter/digit/hyphen (not an underscore). The suffix may also carry a UUID
+(auto-detected).
+If a name contains a SPACE or any other character outside letters/digits/hyphens/
+underscores, double-quote the name in place of the underscores instead:
+  $c"Hard Drive"   $f"USB Port"   $v"max voltage"
+Use the quoted form only when needed; plain $x_<name>_ stays valid for simple names.
+(A name may not itself contain a double-quote character.)
+
+RELATED PRODUCTS & MODULES — a rule may reference an element that lives in another
+product or knowledge module this file is linked to (via BASED ON, CONSISTS OF, or
+INFLUENCES). Reference it by its plain name with the normal sigil — e.g. $c_shared_option_
+— exactly as if it were local. Discover linked files with getStructuralRules, and their
+element names by calling getProductStructure on the related file. If the same name exists
+in more than one linked module the reference is ambiguous and will be rejected — use a
+name that is unique across the linked files.
+
+CONTROL OPERATORS — middle of a rule, separated from operands by ':' :
+  ->              IMPLIES (alias accepted: IMPLIES)
+  <->             CORRESPONDS (bidirectional implication; alias: CORRESPONDS)
+  #               ACTIVATES (alias: ACTIVATES)
+  <!>             NOT_WITH (alias: NOT_WITH)
+  onlyWith        ONLY_WITH (alias: ONLY_WITH)
+  removes         REMOVES (alias: REMOVES)
+  makeMandatory   SET_MANDATORY (alias: SET_MANDATORY)
+  readonly        SETS_WRITE_PROTECTION (alias: SETS_WRITE_PROTECTION)
+  setInvisible    SETS_INVISIBLE (alias: SETS_INVISIBLE)
+  setUserInput    SET_AS_USER_INPUT (alias: SET_AS_USER_INPUT)
+  :->             IMPLIES_AS_DEFAULT (alias: IMPLIES_AS_DEFAULT) — like -> but
+                  the right side holds as an overridable default: the user's
+                  explicit decision outranks it. The right side may also be an
+                  ASSIGNMENT: (:-> $c_i7_ : (:= $v_cpu_power_ : <65:LONG>)).
+                  See ASSIGNMENT.
+
+VALID LEFT SIDES — what may stand as the condition of each operator:
+  ->, <->, <!>, onlyWith, removes, makeMandatory with a selection target
+  ($c/$f) on the right: the left must be a condition the user can actually
+  bring about — an attribute ($c), a comparison, or a &merge/|merge/^merge
+  over attributes/variables. A product ($p) is NOT valid there:
+  (:-> $p_..._ : $c_red_) ("when the product is chosen, default red") can
+  never default-select anything.
+  -> or :-> with an assignment ((:= ...)) on the right: a condition works the
+  same way, and the PRODUCT is ALSO valid — an always-true left that makes the
+  equality hold from the start of configuration:
+  (:-> $p_my_car_ : (:= $v_total_ : (+ $v_a_ $v_b_))).
+  #: the product (or knowledge module) goes on the LEFT — activation merely
+  makes a feature AVAILABLE.
+  setInvisible: a real condition (hide while it holds) or the always-active
+  container product/module (hide unconditionally). The left must never be
+  empty.
+
+CONDITION COMBINATORS — combine several LEFT-side conditions; always wrap in parens:
+  (&merge a b ...)   ALL of the conditions hold          (AND)
+  (|merge a b ...)   AT LEAST ONE condition holds        (OR)
+  (^merge a b ...)   EXACTLY ONE condition holds         (ONE-FROM / XOR)
+Each operand is itself a condition: an element, a comparison, or a nested merge.
+
+NEGATION — negate a single condition reference; always wrap in parens:
+  (not $c_x_)    the condition is NOT satisfied (e.g. attribute x is NOT selected)
+Applies ONLY to element references ($c / $f / $d / $b / $m / $p) — NOT to comparisons
+or variables. For a numeric condition use a comparison (>, <=, ...) instead. A negated
+reference may stand anywhere a plain one can — alone, inside a merge, or on the right of
+-> / <-> / <!> / :-> :
+  (-> (not $c_v8_) : $c_eco_)                       eco holds whenever v8 is NOT selected
+  (-> (&merge (not $c_v8_) $c_diesel_) : $f_alarm_) alarm holds while diesel without v8
+
+TARGET COMBINATORS — combine several RIGHT-side targets into ONE compound target:
+  (&split a b ...)   ALL targets together                (AND)
+  (|split a b ...)   AT LEAST ONE target                  (OR)
+  (^split a b ...)   EXACTLY ONE target                   (ONE-FROM / XOR)
+The operator applies to the compound target as a whole, NOT to each target on its own.
+For -> that is the same thing: (-> x : (&split a b)) makes a and b both hold. For <!>
+it is not: (<!> x : (&split a b)) forbids only x together with a AND b combined; x with
+a alone or with b alone stays allowed. To exclude x from EACH target, write one <!> rule
+per target: (<!> x : a) and (<!> x : b).
+The & / | / ^ symbol picks AND/OR/XOR; the SIDE picks the form — combine LEFT-side
+conditions with the …merge form, RIGHT-side targets with the …split form. NEVER put a
+merger on the right or a splitter on the left: (-> $c_v8_ : (&merge $f_a_ $f_b_)) is
+WRONG — write (-> $c_v8_ : (&split $f_a_ $f_b_)).
+Splitters are for ->, <!>, <->, :-> . For #, onlyWith, removes, makeMandatory,
+setInvisible, setUserInput, list multiple targets bare (no operator token):
+  (# left : (t1 t2 ...))   applies the operator to every listed target.
+
+COMPARISONS — only valid as the LHS of a control rule, NOT standalone:
+  =  !=  >  >=  <  <=
+(backend enum names also accepted: EQUAL, NOT_EQUAL, GREATER_THAN, ...)
+The LEFT operand must be flat — a bare variable, literal, or offer param;
+arithmetic is NOT allowed there. The RIGHT operand may be a full arithmetic
+expression. When the arithmetic lands on the left, flip the operator instead:
+  total × 1.25 <= 180   is written   (>= <180:LONG> : (* $v_total_draw_ <1.25:DOUBLE>))
+When several rules need the same derived value, set it into a computed variable
+once and compare against that variable.
+
+ASSIGNMENT — (:= $v_x_ : value) is NOT a command; it is a truth-valued equality
+statement ("x equals value"). It sets a variable only as the RIGHT side of an
+implication: while the left side holds, the equality must be true, and the
+configurator satisfies it by giving the variable that value.
+  (-> $c_i7_ : (:= $v_cpu_power_ : <65:LONG>))         while i7 is selected, cpu_power is 65
+  (:-> $c_i7_ : (:= $v_cpu_power_ : <65:LONG>))        same, but the user may override
+  (:-> $p_my_car_ : (:= $v_total_ : (+ $v_a_ $v_b_)))  always-on formula (product is always true)
+Pick -> vs :-> by intent: -> holds the value strictly; :-> holds it as a default
+the user's explicit decision outranks. A bare (:= ...) rule also parses — the
+language forgivingly reads it as product-implied — but prefer the explicit
+implication form.
+COLLISIONS: all rules hold simultaneously, so two equalities on one variable
+whose conditions can hold AT THE SAME TIME with different values contradict
+each other — (-> $p_x_ : (:= $v_a_ : <2:LONG>)) next to
+(-> $p_x_ : (:= $v_a_ : <3:LONG>)) leaves the model unloadable, and an
+always-active "baseline" next to an option-triggered value silently makes that
+option unselectable. Give one variable at most one value rule active at a time:
+mutually exclusive option triggers, or a single always-on formula (see the
+modeling doctrine's computed-values section).
+ARITHMETIC — wrap operator + operands in parens:
+  +  -  *  /  sqrt  **  ceil  floor
+(backend enum names accepted: SUM, SUB, MUL, DIVISION, SQRT, SQUARE, ROUND_UP, ROUND_DOWN)
+Operand counts: SUB / DIVISION = exactly 2; SQRT/SQUARE/ceil/floor = exactly 1; +/* = 2 or more.
+
+MULTI-MODULE AGGREGATES — aggregate a numeric variable ACROSS ALL INSTANCES of the
+product's components (consists-of sub-products) that carry it:
+  ?sum  ?mean  ?min  ?max  ?count
+The ONLY valid form is a standalone equality rule that captures the result in a
+numeric variable (this is the one place a bare = rule stands alone):
+  (= $v_result_ : (?sum $v_part_value_))
+Operands: 1 or more numeric variables ($v); ONE operand is the common case — that
+variable aggregated over every component instance. ?count also accepts attributes
+($c) and counts how often the element occurs across the components.
+Do NOT confuse ?sum with +: (+ $v_a_ $v_b_) adds two values within one instance;
+(?sum $v_a_) totals $v_a_ over every component instance. For averages use ?mean.
+Aggregates are NOT valid inside conditions, arithmetic, := assignments, or on the
+right of a control operator — compute the aggregate in its own rule, then reference
+the result variable elsewhere.
+  (= $v_total_weight_ : (?sum $v_module_weight_))   total across all components
+  (= $v_gpu_count_ : (?count $c_gpu_))              how many components selected gpu
+
+INLINE LITERALS — for constant values, use <value:type> wherever a bare operand
+may stand (this covers literals only — see COMPARISONS for where arithmetic may appear):
+  <500:LONG>           integer
+  <3.14:DOUBLE>        float
+  <"red":STRING>       string (quote with double-quotes)
+  <2026-01-15:DATE>    date
+  <12.5:CURRENCY>      currency
+Valid types: LONG, DOUBLE, CURRENCY, STRING, DATE, DATETIME, TIME, FILE.
+
+WORKED EXAMPLES:
+  1. Activate a feature so it is available in the configurator:
+       (# $p_my_car_ : $f_engine_)
+     Hide a feature while a condition holds (it stays activated):
+       (setInvisible $c_legacy_ : $f_legacy_options_)
+     Show a feature only while a condition holds = hide it the rest of the time:
+       (setInvisible (not $c_sport_) : $f_spoiler_)
+     Numeric variant (visible only while voltage > 220):
+       (setInvisible (<= $v_voltage_ : <220:LONG>) : $f_alarm_)
+     Hide unconditionally (container on the left; the left must never be empty):
+       (setInvisible $p_my_car_ : $f_secret_)
+     When to activate or hide what is doctrine, not grammar — see the modeling
+     doctrine's "Activation & visibility" section.
+  2. v8 implies red — no valid configuration has v8 without red:
+       (-> $c_v8_ : $c_red_)
+  3. While v8 is selected, horsepower defaults to 500 (:-> = the user may
+     override; use -> to hold the value strictly):
+       (:-> $c_v8_ : (:= $v_horsepower_ : <500:LONG>))
+  4. The alarm feature holds whenever voltage exceeds 220:
+       (-> (> $v_voltage_ : <220:LONG>) : $f_alarm_)
+  5. The alarm feature holds whenever voltage exceeds the configured max:
+       (-> (> $v_voltage_ : $v_max_voltage_) : $f_alarm_)
+  6. Premium implies leather seats and vice versa:
+       (<-> $c_premium_ : $c_leather_seats_)
+  7. Diesel is valid only together with summer tires:
+       (onlyWith $c_diesel_ : $c_summer_tires_)
+  8. While premium is selected, warranty is mandatory:
+       (makeMandatory $c_premium_ : $f_warranty_)
+  9. V8 and compact can never be combined:
+       (<!> $c_v8_ : $c_compact_)
+       V8 can be combined neither with compact nor with eco (one rule per target):
+       (<!> $c_v8_ : $c_compact_)
+       (<!> $c_v8_ : $c_eco_)
+       WRONG: (<!> $c_v8_ : (&split $c_compact_ $c_eco_)) — forbids only v8 with
+       compact AND eco at once; v8 with just one of them stays allowed.
+ 10. Total is always the sum of a, b, c (product-left formula):
+       (:-> $p_my_car_ : (:= $v_total_ : (+ $v_a_ $v_b_ $v_c_)))
+
+MULTI-CONDITION / MULTI-TARGET EXAMPLES:
+ 11. Red is default-selected while v8 is selected (the user can deselect it):
+       (:-> $c_v8_ : $c_red_)
+       WRONG: (:-> $p_laptop_ : (&split $c"Core i5" $c"16 GB RAM")) — a product can
+       never default-SELECT attributes; when the right side is a selection, the
+       left of :-> must be a condition. (The product on the left is valid only
+       with an assignment on the right — see example 10.)
+ 12. The alarm holds while BOTH v8 and diesel are selected (AND):
+       (-> (&merge $c_v8_ $c_diesel_) : $f_alarm_)
+ 13. The alarm holds while EITHER v8 or diesel is selected (OR):
+       (-> (|merge $c_v8_ $c_diesel_) : $f_alarm_)
+ 14. The alarm holds while EXACTLY ONE of v8 / diesel is selected (ONE-FROM / XOR):
+       (-> (^merge $c_v8_ $c_diesel_) : $f_alarm_)
+ 15. v8 implies engine AND alarm together (splitter):
+       (-> $c_v8_ : (&split $f_engine_ $f_alarm_))
+ 16. While premium is selected, warranty and engine are both mandatory (bare list):
+       (makeMandatory $c_premium_ : ($f_warranty_ $f_engine_))
+ 17. Red is removed whenever v8 is NOT selected (negated condition):
+       (removes (not $c_v8_) : $c_red_)
+
+RULES ARE READ BACK IN THE SAME GRAMMAR. Use getRules to retrieve existing rules,
+copy them, and modify them to compose new rules.
+
+WHAT IS NOT YET SUPPORTED (these will throw clear errors if used):
+  - Date rules (dateToday, addDate, diffDate, extract, assignDate) — currently
+    disabled; the CPQ backend rejects rules that reference a DATE variable.
+  - Multi-module operators ?asgn, ?set, ?mcor, ?cardinality, ?consists
+  - basedOn, bundleContains, influences, showHint, textIncl,
+    setGlobalWorkflow, setCardinality
+  - Numeric mergers (concat / avg) — for averages use ?mean
+  - 'userInput' in default assignments
+  - Product finders ($pf), offer params ($o)

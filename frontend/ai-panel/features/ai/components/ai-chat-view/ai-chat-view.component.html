@@ -1,0 +1,18 @@
+@let isResponseLoading = facade.$isResponseLoading();
+
+<mm-plan-strip />
+<mm-chat-container
+  [$chatMessages]="facade.$chatMessages()"
+  [$isResponseLoading]="isResponseLoading"
+  [$loadingActivity]="facade.$loadingActivity()"
+  [$streamingContent]="facade.$streamingContent()"
+  [$streamingIsFinal]="facade.$streamingIsFinal()"
+/>
+<div class="input-container">
+  <mm-chat-input
+    [$isResponseLoading]="isResponseLoading"
+    [$isStopping]="facade.$isStopping()"
+    (messageSent)="sendNewMessage($event)"
+    (stopRequested)="stopGenerating()"
+  />
+</div>

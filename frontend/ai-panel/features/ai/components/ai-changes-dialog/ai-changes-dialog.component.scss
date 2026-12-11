@@ -1,0 +1,121 @@
+@use "colors" as *;
+@use "constants" as *;
+
+:host {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+mm-dialog-content {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.changes-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: $normal-space;
+}
+
+.changes-detail {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: $half-space;
+}
+
+.empty-state {
+  padding: $normal-space;
+  opacity: 0.7;
+}
+
+.file-tabs {
+  display: flex;
+  flex-direction: row;
+  gap: $quarter-space;
+  border-bottom: 1px solid $border-color;
+  flex: none;
+  overflow-x: auto;
+}
+
+.file-tab {
+  display: flex;
+  align-items: center;
+  gap: $quarter-space;
+  padding: $quarter-space $half-space;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: none;
+  cursor: pointer;
+  white-space: nowrap;
+
+  &.active {
+    border-bottom-color: $secondary-color;
+    font-weight: $font-weight-bolder;
+  }
+
+  &.created {
+    color: $badge-text-color-success;
+  }
+
+  &.modified {
+    color: $notification-text-color-warning;
+  }
+
+  &.deleted {
+    color: $badge-text-color-error;
+    text-decoration: line-through;
+  }
+}
+
+mm-ai-changes-file-preview {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.side-effects {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: $quarter-space;
+  padding-top: $quarter-space;
+  border-top: 1px solid $border-color;
+  font-size: 0.85em;
+  opacity: 0.8;
+}
+
+.side-effects-label {
+  font-weight: $font-weight-bolder;
+}
+
+.side-effect {
+  background: $info-color-light;
+  border-radius: $border-radius;
+  padding: 1px $quarter-space;
+}
+
+.revert-button {
+  height: $dialog-footer-button-height;
+  padding: $half-space $normal-space;
+  color: $negative-color;
+  border: 1px solid $negative-color;
+  background-color: $surface-color;
+
+  &:hover:not(:disabled) {
+    background-color: $badge-background-color-error;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: default;
+    background-color: $surface-color;
+  }
+}

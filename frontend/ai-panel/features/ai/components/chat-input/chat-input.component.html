@@ -1,0 +1,177 @@
+@let attachments = $attachments();
+@let canSend = $canSend();
+@let currentMode = $currentMode();
+@let currentModelView = $currentModelView();
+@let isResponseLoading = $isResponseLoading();
+@let modeId = $modeId();
+
+<div
+  class="wrapper"
+  [attr.data-mode]="modeId"
+  [class.is-dragging]="$isDragging()"
+  [class.is-window-dragging]="$isWindowDragging()"
+  (dragover)="onDragOver($event)"
+  (dragleave)="onDragLeave($event)"
+  (drop)="onDrop($event)"
+>
+  <div class="card" [class.is-ready]="canSend">
+    @if ($isDragging() || $isWindowDragging()) {
+      <div class="drop-overlay">{{ "AI.CHAT_INPUT.DROP_FILES" | libTranslate }}</div>
+    }
+
+    @if (attachments.length > 0) {
+      <div class="attachments">
+        @for (file of attachments; track file.name; let index = $index) {
+          <div class="attachment-chip" [title]="file.name">
+            <mm-icon [$iconKey]="file.name | attachmentIcon" [$iconSize]="'small'" />
+            <span class="attachment-name">{{ file.name }}</span>
+            <button
+              type="button"
+              class="attachment-remove-button"
+              [attr.aria-label]="'AI.CHAT_INPUT.REMOVE_ATTACHMENT' | libTranslate"
+              (click)="removeAttachment(index)"
+            >
+              <mm-icon [$iconKey]="'mm_close'" [$iconSize]="'tiny'" />
+            </button>
+          </div>
+        }
+      </div>
+    }
+
+    @if ($attachmentError(); as error) {
+      <div class="attachment-error" role="alert">{{ error | libTranslate }}</div>
+    }
+
+    <textarea
+      #messageInput
+      class="message-input"
+      [placeholder]="
+        (isResponseLoading
+          ? 'AI.CHAT_INPUT.PLACEHOLDER.WAITING'
+          : 'AI.CHAT_INPUT.PLACEHOLDER.TYPE_MESSAGE'
+        ) | libTranslate
+      "
+      [ngModel]="$text()"
+      [disabled]="isResponseLoading"
+      (input)="onInput()"
+      (keydown)="onKeyDown($event)"
+      rows="1"
+    ></textarea>
+
+    <div class="toolbar">
+      <div class="toolbar-left">
+        <button
+          type="button"
+          class="icon-button"
+          [title]="'AI.CHAT_INPUT.ATTACH_FILES' | libTranslate"
+          [attr.aria-label]="'AI.CHAT_INPUT.ATTACH_FILES' | libTranslate"
+          (click)="openFilePicker()"
+        >
+          <mm-icon [$iconKey]="'mm_paperclip'" />
+        </button>
+        <input
+          #fileInput
+          type="file"
+          multiple
+          [accept]="acceptAttr"
+          class="hidden-file-input"
+          (change)="onFileSelected()"
+        />
+        <div class="divider"></div>
+        <div
+          class="segment-group"
+          role="tablist"
+          [attr.aria-label]="'AI.CHAT_INPUT.MODE' | libTranslate"
+        >
+          @for (mode of chatModes; track mode.id) {
+            <button
+              type="button"
+              role="tab"
+              class="segment-button"
+              [class.is-on]="mode.id === modeId"
+              [class.is-disabled]="mode.disabled"
+              [disabled]="mode.disabled"
+              [attr.aria-selected]="mode.id === modeId"
+              [attr.aria-disabled]="mode.disabled ? 'true' : null"
+              [title]="
+                (mode.desc | libTranslate) +
+                (mode.disabled ? ' ' + ('AI.CHAT_INPUT.COMING_SOON' | libTranslate) : '')
+              "
+              (click)="setMode(mode.id)"
+            >
+              <mm-icon [$iconKey]="mode.icon" [$iconSize]="'small'" />
+              <span>{{ mode.short | libTranslate }}</span>
+            </button>
+          }
+        </div>
+      </div>
+
+      <div class="toolbar-right">
+        <div class="model-wrapper">
+          <button
+            type="button"
+            class="model-button"
+            [class.is-open]="$isModelPickerOpen()"
+            [class.is-unavailable]="currentModelView && !currentModelView.available"
+            (mousedown)="$event.stopPropagation()"
+            (click)="toggleModelPicker()"
+          >
+            @if ($currentModelView(); as modelView) {
+              <mm-icon [$iconKey]="modelView.icon" [$iconSize]="'medium'" />
+              <span class="model-name">{{ modelView.name }}</span>
+            } @else {
+              <span class="model-name">{{ "AI.CHAT_INPUT.SELECT_MODEL" | libTranslate }}</span>
+            }
+            <mm-icon [$iconKey]="'mm_chevron_down'" [$iconSize]="'small'" />
+          </button>
+          @if ($isModelPickerOpen() && $catalog().length > 0) {
+            <mm-model-picker
+              [$catalog]="$catalog()"
+              [$selectedProvider]="$selectedProvider()"
+              [$selectedModel]="$selectedModelName()"
+              (picked)="onModelPicked($event)"
+              (closed)="closeModelPicker()"
+            />
+          }
+        </div>
+        @if (isResponseLoading) {
+          <button
+            type="button"
+            class="send-button"
+            [disabled]="$isStopping()"
+            [attr.aria-label]="'AI.CHAT_INPUT.STOP' | libTranslate"
+            [title]="'AI.CHAT_INPUT.STOP' | libTranslate"
+            (click)="stop()"
+          >
+            <mm-icon [$iconKey]="'mm_stop_white'" [$iconSize]="'medium'" />
+          </button>
+        } @else {
+          <button
+            type="button"
+            class="send-button"
+            [disabled]="!canSend"
+            [attr.aria-label]="
+              (canSend ? 'AI.CHAT_INPUT.SEND' : 'AI.CHAT_INPUT.TYPE_A_MESSAGE') | libTranslate
+            "
+            [title]="
+              (canSend ? 'AI.CHAT_INPUT.SEND_ENTER' : 'AI.CHAT_INPUT.TYPE_A_MESSAGE') | libTranslate
+            "
+            (click)="send()"
+          >
+            <mm-icon
+              [$iconKey]="canSend ? 'mm_arrow_upward_white' : 'mm_arrow_upward'"
+              [$iconSize]="'medium'"
+            />
+          </button>
+        }
+      </div>
+    </div>
+  </div>
+
+  <div class="meta">
+    <span class="meta-mode">
+      <mm-icon [$iconKey]="currentMode.icon" [$iconSize]="'tiny'" />
+      {{ currentMode.name | libTranslate }} · {{ currentMode.desc | libTranslate }}
+    </span>
+  </div>
+</div>

@@ -1,0 +1,53 @@
+@let filteredCatalog = $filteredCatalog();
+
+<div
+  class="popover popover-model"
+  role="dialog"
+  [attr.aria-label]="'AI.CHAT_INPUT.SELECT_MODEL' | libTranslate"
+>
+  <div class="popover-header">
+    <mm-icon [$iconKey]="'mm_search'" [$iconSize]="'small'" />
+    <input
+      class="popover-search"
+      [placeholder]="'AI.CHAT_INPUT.MODEL_PICKER.SEARCH_MODELS' | libTranslate"
+      [ngModel]="$filter()"
+      (ngModelChange)="$filter.set($event)"
+      autofocus
+    />
+  </div>
+  <div class="popover-body">
+    @if (filteredCatalog.length === 0) {
+      <div class="popover-empty">{{ $noMatches() | libTranslate }}</div>
+    }
+    @for (provider of filteredCatalog; track provider.provider) {
+      <div class="popover-group">
+        <div class="popover-group-header">
+          <mm-icon [$iconKey]="providerMeta(provider.provider).icon" [$iconSize]="'small'" />
+          <span>{{ provider.providerDisplayName }}</span>
+          @if (!provider.enabled) {
+            <span class="pill pill-locked">
+              <mm-icon [$iconKey]="'mm_lock'" [$iconSize]="'tiny'" />
+              {{ "AI.CHAT_INPUT.MODEL_PICKER.CONNECT" | libTranslate }}
+            </span>
+          }
+        </div>
+        @for (model of provider.models; track model.name) {
+          @let selected = isSelected(provider.provider, model.name);
+          <button
+            type="button"
+            class="popover-row"
+            [class.is-selected]="selected"
+            [class.is-disabled]="!provider.enabled"
+            [disabled]="!provider.enabled"
+            (click)="pick(provider, model.name)"
+          >
+            <span class="popover-row-name">{{ model.displayName }}</span>
+            @if (selected) {
+              <mm-icon [$iconKey]="'mm_check'" [$iconSize]="'small'" />
+            }
+          </button>
+        }
+      </div>
+    }
+  </div>
+</div>

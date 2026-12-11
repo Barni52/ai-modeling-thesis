@@ -1,0 +1,44 @@
+<ng-template #body>
+  @for (segment of $segments(); track $index) {
+    @if (segment.kind === "markdown") {
+      <div [innerHTML]="segment.text | markdown"></div>
+    } @else if (segment.kind === "rule" && segment.rule; as rule) {
+      <mm-chat-rule [$rule]="rule" />
+    }
+  }
+</ng-template>
+
+@let content = $content();
+@let fileNames = $fileNames();
+
+@if ($isLoadingResponse()) {
+  @if (content) {
+    <div class="bubble" [class.loading-activity]="$glare()">
+      <ng-container [ngTemplateOutlet]="body" />
+    </div>
+  } @else {
+    <div class="typing-indicator">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  }
+} @else {
+  <div class="bubble">
+    @if (fileNames?.length) {
+      <div class="bubble-files">
+        @for (name of fileNames ?? []; track name) {
+          <div class="bubble-file-chip">
+            <mm-icon
+              class="bubble-file-icon"
+              [$iconKey]="name | attachmentIcon"
+              [$iconSize]="'medium'"
+            />
+            <span class="bubble-file-name" [title]="name">{{ name }}</span>
+          </div>
+        }
+      </div>
+    }
+    <ng-container [ngTemplateOutlet]="body" />
+  </div>
+}

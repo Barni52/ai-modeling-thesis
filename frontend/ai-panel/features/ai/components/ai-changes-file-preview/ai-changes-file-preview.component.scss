@@ -1,0 +1,90 @@
+@use "colors" as *;
+@use "constants" as *;
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: $normal-space;
+  padding: $half-space 0;
+}
+
+.section-tabs {
+  display: flex;
+  width: max-content;
+  gap: 2px;
+  padding: 2px;
+  background-color: $background-color;
+  border: 1px solid $border-color-light;
+  border-radius: $border-radius;
+  flex: none;
+}
+
+.section-tab {
+  height: auto;
+  gap: $quarter-space;
+  padding: $quarter-space $half-space;
+  color: $on-surface-color;
+
+  &.active {
+    background-color: $surface-color;
+    box-shadow: 0 0 0 1px $border-color;
+    font-weight: $font-weight-bolder;
+
+    &:hover {
+      background-color: $surface-color;
+    }
+  }
+}
+
+.section-count {
+  font-size: 0.85em;
+  padding: 0 $quarter-space;
+  border: 1px solid $badge-border-color-neutral;
+  border-radius: $border-radius;
+  color: $badge-text-color-neutral;
+  background-color: $badge-background-color-neutral;
+}
+
+.preview-section {
+  display: flex;
+  flex-direction: column;
+  gap: $quarter-space;
+}
+
+.section-empty {
+  opacity: 0.7;
+  font-size: 0.9em;
+}
+
+.structural-rules {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $quarter-space;
+}
+
+.structural-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: $quarter-space;
+  padding: 2px $half-space;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  box-shadow: inset 3px 0 0 0 transparent;
+
+  &.added {
+    box-shadow: inset 3px 0 0 0 $positive-color;
+  }
+
+  &.removed {
+    box-shadow: inset 3px 0 0 0 $negative-color;
+    text-decoration: line-through;
+  }
+
+  &.changed {
+    box-shadow: inset 3px 0 0 0 $warning-color;
+  }
+
+  &.manual {
+    box-shadow: inset 3px 0 0 0 $info-color;
+  }
+}

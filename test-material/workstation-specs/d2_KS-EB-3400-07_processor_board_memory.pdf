@@ -1,0 +1,635 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 6252 >>
+stream
+0.11 0.20 0.35 rg 56.70 745.89 481.88 40.00 re f
+BT 1 1 1 rg /F2 17 Tf 1 0 0 1 70.70 763.89 Tm (KELVARA) Tj ET
+BT 0.72 0.80 0.92 rg /F1 17 Tf 1 0 0 1 160.86 763.89 Tm (SYSTEMS) Tj ET
+BT 0.82 0.87 0.95 rg /F1 7 Tf 1 0 0 1 304.35 765.89 Tm (Kelvara Systems B.V.  |  Havenweg 41  |  2627 AB Delft  |  Netherlands) Tj ET
+BT 0.11 0.20 0.35 rg /F2 10 Tf 1 0 0 1 56.70 719.89 Tm (ENGINEERING BULLETIN) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 442.99 719.89 Tm (Platform Engineering, Delft) Tj ET
+BT 0.10 0.10 0.11 rg /F2 15.5 Tf 1 0 0 1 56.70 690.50 Tm (VANTIS 3400 Processor, Board and Memory Interoperability) Tj ET
+BT 0.42 0.44 0.47 rg /F1 10.5 Tf 1 0 0 1 56.70 674.01 Tm (Released fit combinations for the Trellis processor range) Tj ET
+0.955 0.962 0.972 rg 56.70 641.42 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 641.42 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 648.51 Tm (Bulletin no.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 641.42 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 648.51 Tm (KS-EB-3400-07) Tj ET
+0.955 0.962 0.972 rg 56.70 622.83 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 622.83 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 629.92 Tm (Revision) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 622.83 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 629.92 Tm (A) Tj ET
+0.955 0.962 0.972 rg 56.70 604.23 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 604.23 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 611.33 Tm (Released) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 604.23 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 611.33 Tm (2026-08-12) Tj ET
+0.955 0.962 0.972 rg 56.70 585.64 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 585.64 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 592.74 Tm (Platform) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 585.64 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 592.74 Tm (VANTIS 3400 \(all chassis variants\)) Tj ET
+0.955 0.962 0.972 rg 56.70 567.05 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 567.05 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 574.15 Tm (Supersedes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 567.05 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 574.15 Tm (KS-EB-3400-06 in respect of memory capacity only) Tj ET
+0.955 0.962 0.972 rg 56.70 548.46 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 548.46 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 555.55 Tm (Distribution) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 548.46 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 555.55 Tm (Order desk, field service, channel partners, catalogue data owners) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 508.46 Tm (1   Purpose) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 502.46 m 538.58 502.46 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 475.35 Tm (This bulletin states the released fit combinations for the VANTIS 3400 platform following the addition of the two) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 462.24 Tm (24-core processors and the 256 GB memory capacity. It replaces the memory section of the previous bulletin in) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 449.13 Tm (full. Everything else in KS-EB-3400-06 remains in force.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 430.02 Tm (The platform is ordered as a processor, a board, a memory capacity, a memory kit type, a fan kit, a power supply) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 416.91 Tm (and a chassis. The socket is not ordered: it follows from the processor, and the board must carry the same socket.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 403.80 Tm (Section 2 gives the processor list with its socket, and Section 3 gives the boards.) Tj ET
+BT 0.10 0.10 0.11 rg /F2 10.5 Tf 1 0 0 1 56.70 379.80 Tm (1.1  Background) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 354.69 Tm (The Trellis range was released in two waves. The first wave, the four processors up to the TR-3460, was built) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 341.58 Tm (around a single memory kit and a single fan kit, and the platform carried almost no restrictions beyond the socket.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 328.47 Tm (The second wave adds two processors with a substantially higher rated power and a memory bank that reaches) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 315.36 Tm (256 GB, and both of those changes bring restrictions that the order desk and the published catalogue have to) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 302.25 Tm (carry.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 283.14 Tm (Two further changes reached the platform at the same time and are covered here so that only one bulletin has to) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 270.03 Tm (be read. The 850 W supply moved to the long body, which took it out of the Compact chassis, and the High Airflow) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 256.92 Tm (fan kit was given the deeper hub, which had the same effect. Neither change was made for the new processors;) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 243.81 Tm (both were made to bring the parts in line with the 5000 series, and both are permanent.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 206.81 Tm (2   Processor range) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 200.81 m 538.58 200.81 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 173.70 Tm (Six processors are released on the platform. Each one is built for one socket only, and the socket cannot be) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 160.59 Tm (changed in the field because the retention frame is riveted to the board.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 143.59 Tm (Table 2-1   Trellis processor range) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Platform Engineering  |  Internal and channel partners) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 259.08 40.00 Tm (KS-EB-3400-07  Rev A) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 1 of 5) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 12594 >>
+stream
+BT 0.11 0.20 0.35 rg /F2 8 Tf 1 0 0 1 56.70 807.89 Tm (Kelvara Systems B.V.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 456.32 807.89 Tm (KS-EB-3400-07  Rev A) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 801.89 m 538.58 801.89 l S
+0.90 0.92 0.945 rg 56.70 765.57 95.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 765.57 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 772.58 Tm (Processor) Tj ET
+0.90 0.92 0.945 rg 152.68 765.57 81.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 152.68 765.57 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 157.18 772.58 Tm (Socket) Tj ET
+0.90 0.92 0.945 rg 234.66 765.57 67.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 234.66 765.57 67.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 239.16 772.58 Tm (Cores) Tj ET
+0.90 0.92 0.945 rg 302.64 765.57 81.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 302.64 765.57 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 307.14 772.58 Tm (Rated power) Tj ET
+0.90 0.92 0.945 rg 384.62 765.57 153.96 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 384.62 765.57 153.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 389.12 772.58 Tm (Notes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 747.24 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 754.25 Tm (TR-3410) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 747.24 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 754.25 Tm (LX-820) Tj ET
+0.72 0.74 0.77 RG 0.5 w 234.66 747.24 67.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 239.16 754.25 Tm (4) Tj ET
+0.72 0.74 0.77 RG 0.5 w 302.64 747.24 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 307.14 754.25 Tm (65 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 384.62 747.24 153.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 389.12 754.25 Tm (Entry office build.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 728.92 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 735.93 Tm (TR-3420) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 728.92 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 735.93 Tm (LX-820) Tj ET
+0.72 0.74 0.77 RG 0.5 w 234.66 728.92 67.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 239.16 735.93 Tm (6) Tj ET
+0.72 0.74 0.77 RG 0.5 w 302.64 728.92 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 307.14 735.93 Tm (95 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 384.62 728.92 153.96 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 710.59 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 717.61 Tm (TR-3440) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 710.59 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 717.61 Tm (LX-820) Tj ET
+0.72 0.74 0.77 RG 0.5 w 234.66 710.59 67.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 239.16 717.61 Tm (8) Tj ET
+0.72 0.74 0.77 RG 0.5 w 302.64 710.59 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 307.14 717.61 Tm (105 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 384.62 710.59 153.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 389.12 717.61 Tm (Highest core count on LX-820.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 692.27 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 699.28 Tm (TR-3460) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 692.27 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 699.28 Tm (LX-960) Tj ET
+0.72 0.74 0.77 RG 0.5 w 234.66 692.27 67.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 239.16 699.28 Tm (12) Tj ET
+0.72 0.74 0.77 RG 0.5 w 302.64 692.27 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 307.14 699.28 Tm (125 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 384.62 692.27 153.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 389.12 699.28 Tm (Entry point of the LX-960 socket.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 673.95 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 680.96 Tm (TR-3480) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 673.95 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 680.96 Tm (LX-960) Tj ET
+0.72 0.74 0.77 RG 0.5 w 234.66 673.95 67.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 239.16 680.96 Tm (16) Tj ET
+0.72 0.74 0.77 RG 0.5 w 302.64 673.95 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 307.14 680.96 Tm (165 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 384.62 673.95 153.96 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 655.62 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 662.63 Tm (TR-3490) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 655.62 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 662.63 Tm (LX-960) Tj ET
+0.72 0.74 0.77 RG 0.5 w 234.66 655.62 67.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 239.16 662.63 Tm (24) Tj ET
+0.72 0.74 0.77 RG 0.5 w 302.64 655.62 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 307.14 662.63 Tm (205 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 384.62 655.62 153.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 389.12 662.63 Tm (Added in this revision.) Tj ET
+0.955 0.962 0.972 rg 56.70 607.98 481.88 38.64 re f
+0.11 0.20 0.35 RG 2.2 w 56.70 607.98 m 56.70 646.62 l S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 69.70 631.70 Tm (The socket printed on the packing label is the socket of the fitted processor. Field replacement of a processor is) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 69.70 619.38 Tm (limited to another processor of the same socket.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 567.98 Tm (3   Boards) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 561.98 m 538.58 561.98 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 534.87 Tm (Four boards are released. The socket column decides which processors a board accepts, and the maximum) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 521.76 Tm (capacity column is a hard limit set by the memory controller trace layout, not by the number of slots alone.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 504.76 Tm (Table 3-1   Board range) Tj ET
+0.90 0.92 0.945 rg 56.70 479.44 83.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 479.44 83.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 486.45 Tm (Board) Tj ET
+0.90 0.92 0.945 rg 140.68 479.44 77.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 140.68 479.44 77.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 145.18 486.45 Tm (Socket) Tj ET
+0.90 0.92 0.945 rg 218.66 479.44 77.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 218.66 479.44 77.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 223.16 486.45 Tm (Memory slots) Tj ET
+0.90 0.92 0.945 rg 296.64 479.44 103.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 296.64 479.44 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 301.14 486.45 Tm (Maximum memory) Tj ET
+0.90 0.92 0.945 rg 400.61 479.44 137.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 400.61 479.44 137.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 405.11 486.45 Tm (Slot rows) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 461.11 83.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 468.13 Tm (BM-3610) Tj ET
+0.72 0.74 0.77 RG 0.5 w 140.68 461.11 77.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 145.18 468.13 Tm (LX-820) Tj ET
+0.72 0.74 0.77 RG 0.5 w 218.66 461.11 77.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 223.16 468.13 Tm (2) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 461.11 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 468.13 Tm (64 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 400.61 461.11 137.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 405.11 468.13 Tm (2 short, 1 long) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 442.79 83.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 449.80 Tm (BM-3630) Tj ET
+0.72 0.74 0.77 RG 0.5 w 140.68 442.79 77.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 145.18 449.80 Tm (LX-820) Tj ET
+0.72 0.74 0.77 RG 0.5 w 218.66 442.79 77.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 223.16 449.80 Tm (4) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 442.79 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 449.80 Tm (128 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 400.61 442.79 137.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 405.11 449.80 Tm (2 short, 2 long) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 424.47 83.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 431.48 Tm (BM-3650) Tj ET
+0.72 0.74 0.77 RG 0.5 w 140.68 424.47 77.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 145.18 431.48 Tm (LX-960) Tj ET
+0.72 0.74 0.77 RG 0.5 w 218.66 424.47 77.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 223.16 431.48 Tm (4) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 424.47 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 431.48 Tm (192 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 400.61 424.47 137.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 405.11 431.48 Tm (1 short, 3 long) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 406.14 83.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 413.15 Tm (BM-3670) Tj ET
+0.72 0.74 0.77 RG 0.5 w 140.68 406.14 77.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 145.18 413.15 Tm (LX-960) Tj ET
+0.72 0.74 0.77 RG 0.5 w 218.66 406.14 77.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 223.16 413.15 Tm (8) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 406.14 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 413.15 Tm (256 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 400.61 406.14 137.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 405.11 413.15 Tm (4 long, 1 wide) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8.8 Tf 1 0 0 1 56.70 385.00 Tm (The eight-slot board BM-3670 is released only with the two highest processors, TR-3480 and TR-3490. The memory) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8.8 Tf 1 0 0 1 56.70 372.85 Tm (controller of the TR-3460 does not drive the second bank of four slots.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 335.85 Tm (4   Memory) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 329.85 m 538.58 329.85 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 302.74 Tm (Memory is ordered as a capacity in gigabytes and a kit type. The capacity runs from 8 GB to 256 GB and is) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 289.63 Tm (ordered in multiples of 8 GB. An order that does not state a capacity is built with 32 GB.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 270.52 Tm (Two kit types are released. The Unbuffered kit is the standard part. The Registered kit carries the buffered) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 257.41 Tm (modules needed above 128 GB and is electrically supported on the LX-960 boards only; it is not offered below 64) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 244.30 Tm (GB, where its latency penalty is not offset by any capacity gain.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 227.30 Tm (Table 4-1   Memory kit types) Tj ET
+0.90 0.92 0.945 rg 56.70 201.98 103.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 201.98 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 208.99 Tm (Kit type) Tj ET
+0.90 0.92 0.945 rg 160.67 201.98 129.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 160.67 201.98 129.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 165.17 208.99 Tm (Order code) Tj ET
+0.90 0.92 0.945 rg 290.64 201.98 247.94 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 290.64 201.98 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 295.14 208.99 Tm (Released range) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 183.66 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 190.67 Tm (Unbuffered) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 183.66 129.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 190.67 Tm (MK-3510) Tj ET
+0.72 0.74 0.77 RG 0.5 w 290.64 183.66 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 295.14 190.67 Tm (8 GB to 128 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 165.33 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 172.34 Tm (Registered) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 165.33 129.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 172.34 Tm (MK-3530) Tj ET
+0.72 0.74 0.77 RG 0.5 w 290.64 165.33 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 295.14 172.34 Tm (64 GB to 256 GB, LX-960 boards only) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 143.22 Tm (Above 128 GB the Registered kit is mandatory. Between 64 GB and 128 GB inclusive either kit type can be) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 130.11 Tm (ordered, subject to the board carrying the LX-960 socket in the case of the Registered kit.) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Platform Engineering  |  Internal and channel partners) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 259.08 40.00 Tm (KS-EB-3400-07  Rev A) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 2 of 5) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 9811 >>
+stream
+BT 0.11 0.20 0.35 rg /F2 8 Tf 1 0 0 1 56.70 807.89 Tm (Kelvara Systems B.V.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 456.32 807.89 Tm (KS-EB-3400-07  Rev A) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 801.89 m 538.58 801.89 l S
+BT 0.10 0.10 0.11 rg /F2 10.5 Tf 1 0 0 1 56.70 765.89 Tm (4.1  Cooling of the memory bank) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 740.78 Tm (At 192 GB and above the memory bank sits inside the processor airflow path and the High Airflow fan kit FK-3930) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 727.67 Tm (is required. Below 192 GB the Standard fan kit FK-3910 is sufficient for every released processor.) Tj ET
+BT 0.10 0.10 0.11 rg /F2 10.5 Tf 1 0 0 1 56.70 703.67 Tm (4.2  Qualified modules) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 678.56 Tm (The ordered capacity is made up at the factory from the qualified modules below. The module mix is not a) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 665.45 Tm (customer selection and is not printed on the order acknowledgement; it is recorded in the build record held against) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 652.34 Tm (the serial number.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 635.34 Tm (Table 4-2   Qualified memory modules) Tj ET
+0.90 0.92 0.945 rg 56.70 610.02 87.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 610.02 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 617.03 Tm (Module) Tj ET
+0.90 0.92 0.945 rg 144.68 610.02 73.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 144.68 610.02 73.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 149.18 617.03 Tm (Size) Tj ET
+0.90 0.92 0.945 rg 218.66 610.02 87.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 218.66 610.02 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 223.16 617.03 Tm (Kit type) Tj ET
+0.90 0.92 0.945 rg 306.64 610.02 231.94 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 306.64 610.02 231.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 311.14 617.03 Tm (Notes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 591.69 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 598.70 Tm (MM-3521) Tj ET
+0.72 0.74 0.77 RG 0.5 w 144.68 591.69 73.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 149.18 598.70 Tm (8 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 218.66 591.69 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 223.16 598.70 Tm (Unbuffered) Tj ET
+0.72 0.74 0.77 RG 0.5 w 306.64 591.69 231.94 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 573.37 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 580.38 Tm (MM-3522) Tj ET
+0.72 0.74 0.77 RG 0.5 w 144.68 573.37 73.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 149.18 580.38 Tm (16 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 218.66 573.37 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 223.16 580.38 Tm (Unbuffered) Tj ET
+0.72 0.74 0.77 RG 0.5 w 306.64 573.37 231.94 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 555.04 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 562.06 Tm (MM-3523) Tj ET
+0.72 0.74 0.77 RG 0.5 w 144.68 555.04 73.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 149.18 562.06 Tm (32 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 218.66 555.04 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 223.16 562.06 Tm (Unbuffered) Tj ET
+0.72 0.74 0.77 RG 0.5 w 306.64 555.04 231.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 311.14 562.06 Tm (Highest unbuffered module.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 536.72 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 543.73 Tm (MM-3541) Tj ET
+0.72 0.74 0.77 RG 0.5 w 144.68 536.72 73.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 149.18 543.73 Tm (16 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 218.66 536.72 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 223.16 543.73 Tm (Registered) Tj ET
+0.72 0.74 0.77 RG 0.5 w 306.64 536.72 231.94 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 518.40 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 525.41 Tm (MM-3542) Tj ET
+0.72 0.74 0.77 RG 0.5 w 144.68 518.40 73.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 149.18 525.41 Tm (32 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 218.66 518.40 87.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 223.16 525.41 Tm (Registered) Tj ET
+0.72 0.74 0.77 RG 0.5 w 306.64 518.40 231.94 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 488.55 87.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 507.08 Tm (MM-3543) Tj ET
+0.72 0.74 0.77 RG 0.5 w 144.68 488.55 73.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 149.18 507.08 Tm (64 GB) Tj ET
+0.72 0.74 0.77 RG 0.5 w 218.66 488.55 87.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 223.16 507.08 Tm (Registered) Tj ET
+0.72 0.74 0.77 RG 0.5 w 306.64 488.55 231.94 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 311.14 507.08 Tm (Two of these are needed to reach 256 GB together with) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 311.14 495.56 Tm (the 32 GB modules.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8.8 Tf 1 0 0 1 56.70 467.40 Tm (Modules of the two kit types are never mixed in one machine. A machine that is upgraded from an Unbuffered build to a) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8.8 Tf 1 0 0 1 56.70 455.26 Tm (capacity above 128 GB has its full memory bank replaced.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 418.26 Tm (5   Chassis, power and fan kits) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 412.26 m 538.58 412.26 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 385.15 Tm (Two chassis variants and three power supplies are released on the platform.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 368.15 Tm (Table 5-1   Chassis and power supply range) Tj ET
+0.90 0.92 0.945 rg 56.70 342.83 103.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 342.83 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 349.84 Tm (Item) Tj ET
+0.90 0.92 0.945 rg 160.67 342.83 107.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 160.67 342.83 107.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 165.17 349.84 Tm (Order code) Tj ET
+0.90 0.92 0.945 rg 268.65 342.83 269.93 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 268.65 342.83 269.93 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 273.15 349.84 Tm (Description) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 324.50 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 331.51 Tm (Compact chassis) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 324.50 107.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 331.51 Tm (CH-3810) Tj ET
+0.72 0.74 0.77 RG 0.5 w 268.65 324.50 269.93 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 273.15 331.51 Tm (Two board mounting patterns only: BM-3610 and BM-3630.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 306.18 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 313.19 Tm (Standard chassis) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 306.18 107.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 313.19 Tm (CH-3830) Tj ET
+0.72 0.74 0.77 RG 0.5 w 268.65 306.18 269.93 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 273.15 313.19 Tm (All four boards. Required for any build on the LX-960 socket.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 287.85 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 294.87 Tm (450 W supply) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 287.85 107.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 294.87 Tm (PS-3710) Tj ET
+0.72 0.74 0.77 RG 0.5 w 268.65 287.85 269.93 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 273.15 294.87 Tm (Single rail, short body.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 269.53 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 276.54 Tm (650 W supply) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 269.53 107.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 276.54 Tm (PS-3730) Tj ET
+0.72 0.74 0.77 RG 0.5 w 268.65 269.53 269.93 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 273.15 276.54 Tm (Single rail, short body.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 251.21 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 258.22 Tm (850 W supply) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 251.21 107.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 258.22 Tm (PS-3750) Tj ET
+0.72 0.74 0.77 RG 0.5 w 268.65 251.21 269.93 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 273.15 258.22 Tm (Long body, does not fit the Compact chassis.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 232.88 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 239.89 Tm (Standard fan kit) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 232.88 107.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 239.89 Tm (FK-3910) Tj ET
+0.72 0.74 0.77 RG 0.5 w 268.65 232.88 269.93 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 273.15 239.89 Tm (Two chassis fans.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 203.03 103.97 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 221.57 Tm (High Airflow fan kit) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 203.03 107.97 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 221.57 Tm (FK-3930) Tj ET
+0.72 0.74 0.77 RG 0.5 w 268.65 203.03 269.93 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 273.15 221.57 Tm (Four chassis fans, deeper hub. Not available in the Compact) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 273.15 210.05 Tm (chassis.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 180.92 Tm (The 450 W supply is not released with the two highest processors, TR-3480 and TR-3490. The TR-3490 is) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 167.81 Tm (released with the 850 W supply only.) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Platform Engineering  |  Internal and channel partners) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 259.08 40.00 Tm (KS-EB-3400-07  Rev A) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 3 of 5) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 8009 >>
+stream
+BT 0.11 0.20 0.35 rg /F2 8 Tf 1 0 0 1 56.70 807.89 Tm (Kelvara Systems B.V.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 456.32 807.89 Tm (KS-EB-3400-07  Rev A) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 801.89 m 538.58 801.89 l S
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 768.89 Tm (6   Released combinations) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 762.89 m 538.58 762.89 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 735.78 Tm (The list below is the complete set of restrictions that apply to the platform. Anything not restricted here can be) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 722.67 Tm (ordered freely.) Tj ET
+0.955 0.962 0.972 rg 56.70 686.29 63.98 30.38 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 686.29 63.98 30.38 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 705.17 Tm (C1) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 686.29 417.90 30.38 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 705.17 Tm (The board must carry the same socket as the processor. TR-3410, TR-3420 and TR-3440 take BM-3610) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 693.38 Tm (or BM-3630. TR-3460, TR-3480 and TR-3490 take BM-3650 or BM-3670.) Tj ET
+0.955 0.962 0.972 rg 56.70 667.69 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 667.69 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 674.79 Tm (C2) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 667.69 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 674.79 Tm (Memory capacity runs from 8 GB to 256 GB in multiples of 8 GB.) Tj ET
+0.955 0.962 0.972 rg 56.70 649.10 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 649.10 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 656.20 Tm (C3) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 649.10 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 656.20 Tm (An order that does not state a memory capacity is built with 32 GB.) Tj ET
+0.955 0.962 0.972 rg 56.70 618.72 63.98 30.38 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 618.72 63.98 30.38 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 637.61 Tm (C4) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 618.72 417.90 30.38 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 637.61 Tm (Memory capacity must not exceed the maximum for the fitted board: 64 GB on BM-3610, 128 GB on) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 625.81 Tm (BM-3630, 192 GB on BM-3650, 256 GB on BM-3670.) Tj ET
+0.955 0.962 0.972 rg 56.70 600.13 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 600.13 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 607.22 Tm (C5) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 600.13 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 607.22 Tm (Above 128 GB the Registered kit MK-3530 is required.) Tj ET
+0.955 0.962 0.972 rg 56.70 581.53 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 581.53 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 588.63 Tm (C6) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 581.53 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 588.63 Tm (The Registered kit MK-3530 is released on BM-3650 and BM-3670 only.) Tj ET
+0.955 0.962 0.972 rg 56.70 562.94 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 562.94 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 570.04 Tm (C7) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 562.94 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 570.04 Tm (The Registered kit MK-3530 is not released below 64 GB.) Tj ET
+0.955 0.962 0.972 rg 56.70 544.35 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 544.35 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 551.45 Tm (C8) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 544.35 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 551.45 Tm (At 192 GB and above the High Airflow fan kit FK-3930 is required.) Tj ET
+0.955 0.962 0.972 rg 56.70 525.76 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 525.76 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 532.85 Tm (C9) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 525.76 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 532.85 Tm (The eight-slot board BM-3670 is released with TR-3480 and TR-3490 only.) Tj ET
+0.955 0.962 0.972 rg 56.70 507.17 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 507.17 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 514.26 Tm (C10) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 507.17 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 514.26 Tm (The Compact chassis CH-3810 accepts BM-3610 and BM-3630 only.) Tj ET
+0.955 0.962 0.972 rg 56.70 488.57 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 488.57 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 495.67 Tm (C11) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 488.57 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 495.67 Tm (The High Airflow fan kit FK-3930 cannot be fitted in the Compact chassis CH-3810.) Tj ET
+0.955 0.962 0.972 rg 56.70 469.98 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 469.98 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 477.08 Tm (C12) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 469.98 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 477.08 Tm (The 850 W supply PS-3750 cannot be fitted in the Compact chassis CH-3810.) Tj ET
+0.955 0.962 0.972 rg 56.70 451.39 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 451.39 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 458.49 Tm (C13) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 451.39 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 458.49 Tm (The 450 W supply PS-3710 is not released with TR-3480 or TR-3490.) Tj ET
+0.955 0.962 0.972 rg 56.70 432.80 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 432.80 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 439.89 Tm (C14) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 432.80 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 439.89 Tm (The TR-3490 is released with the 850 W supply PS-3750 only.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 392.80 Tm (7   Firmware) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 386.80 m 538.58 386.80 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 359.69 Tm (The TR-3490 needs platform firmware 3.40.06 or later, which is factory-loaded on every machine built from) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 346.58 Tm (2026-08-12. Machines returned for a processor upgrade are re-flashed as part of the upgrade. The firmware level) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 333.47 Tm (does not affect any of the restrictions in Section 6.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 296.47 Tm (8   Orders in progress) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 290.47 m 538.58 290.47 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 263.36 Tm (Orders acknowledged before the release date of this bulletin are built to the combinations that were in force when) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 250.25 Tm (they were acknowledged, with two exceptions. An order carrying the 850 W supply in a Compact chassis is held) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 237.14 Tm (and the customer is contacted, because that build can no longer be produced. An order carrying a memory) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 224.03 Tm (capacity above the maximum of its board was never producible and is also held.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 204.92 Tm (The order desk holds a list of the affected acknowledgements and works through it with the account managers. No) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 191.81 Tm (order is changed without the customer agreeing to the change in writing.) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Platform Engineering  |  Internal and channel partners) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 259.08 40.00 Tm (KS-EB-3400-07  Rev A) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 4 of 5) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 6195 >>
+stream
+BT 0.11 0.20 0.35 rg /F2 8 Tf 1 0 0 1 56.70 807.89 Tm (Kelvara Systems B.V.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 456.32 807.89 Tm (KS-EB-3400-07  Rev A) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 801.89 m 538.58 801.89 l S
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 768.89 Tm (9   Spares and field replacement) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 762.89 m 538.58 762.89 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 735.78 Tm (Field replacement of a board is limited to a board of the same socket, because a change of socket is a change of) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 722.67 Tm (processor and therefore a change of the whole build. Where a board is no longer produced, the replacement listed) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 709.56 Tm (below is supplied and the machine keeps its original memory capacity.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 692.56 Tm (Table 9-1   Board replacements) Tj ET
+0.90 0.92 0.945 rg 56.70 667.24 119.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 667.24 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 674.25 Tm (Board fitted) Tj ET
+0.90 0.92 0.945 rg 176.67 667.24 119.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 176.67 667.24 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 181.17 674.25 Tm (Replacement) Tj ET
+0.90 0.92 0.945 rg 296.64 667.24 241.94 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 296.64 667.24 241.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 301.14 674.25 Tm (Note) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 648.91 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 655.92 Tm (BM-3610) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 648.91 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 655.92 Tm (BM-3610) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 648.91 241.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 655.92 Tm (In production.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 630.59 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 637.60 Tm (BM-3630) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 630.59 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 637.60 Tm (BM-3630) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 630.59 241.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 637.60 Tm (In production.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 612.26 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 619.28 Tm (BM-3650) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 612.26 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 619.28 Tm (BM-3650) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 612.26 241.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 619.28 Tm (In production.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 593.94 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 600.95 Tm (BM-3670) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 593.94 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 600.95 Tm (BM-3670) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 593.94 241.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 600.95 Tm (In production. Allocated stock, two weeks notice.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 571.83 Tm (Fan kits, supplies and memory modules are stocked in Delft and in the regional depots. The Registered modules) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 558.72 Tm (are stocked in Delft only and are shipped overnight to the depots on demand.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 521.72 Tm (10   Acknowledgement) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 515.72 m 538.58 515.72 l S
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 490.72 Tm (Table 10-1   Bulletin acknowledgement) Tj ET
+0.90 0.92 0.945 rg 56.70 465.40 119.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 465.40 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 472.41 Tm (Function) Tj ET
+0.90 0.92 0.945 rg 176.67 465.40 149.96 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 176.67 465.40 149.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 181.17 472.41 Tm (Name) Tj ET
+0.90 0.92 0.945 rg 326.63 465.40 99.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 326.63 465.40 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 331.13 472.41 Tm (Date) Tj ET
+0.90 0.92 0.945 rg 426.61 465.40 111.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 426.61 465.40 111.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 431.11 472.41 Tm (Signature) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 447.07 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 454.08 Tm (Platform Engineering) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 447.07 149.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 454.08 Tm (R. Veldkamp) Tj ET
+0.72 0.74 0.77 RG 0.5 w 326.63 447.07 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 331.13 454.08 Tm (2026-08-11) Tj ET
+0.72 0.74 0.77 RG 0.5 w 426.61 447.07 111.97 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 428.75 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 435.76 Tm (Order desk) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 428.75 149.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 435.76 Tm (S. Marchetti) Tj ET
+0.72 0.74 0.77 RG 0.5 w 326.63 428.75 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 331.13 435.76 Tm (2026-08-12) Tj ET
+0.72 0.74 0.77 RG 0.5 w 426.61 428.75 111.97 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 410.42 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 417.44 Tm (Field service) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 410.42 149.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 417.44 Tm (T. Okonkwo) Tj ET
+0.72 0.74 0.77 RG 0.5 w 326.63 410.42 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 331.13 417.44 Tm (2026-08-12) Tj ET
+0.72 0.74 0.77 RG 0.5 w 426.61 410.42 111.97 18.32 re S
+BT 0.42 0.44 0.47 rg /F1 8.8 Tf 1 0 0 1 56.70 389.28 Tm (Bulletin queries: platform.engineering@kelvara-systems.example) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Platform Engineering  |  Internal and channel partners) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 259.08 40.00 Tm (KS-EB-3400-07  Rev A) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 5 of 5) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+15 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000146 00000 n 
+0000000301 00000 n 
+0000006605 00000 n 
+0000006760 00000 n 
+0000019407 00000 n 
+0000019562 00000 n 
+0000029425 00000 n 
+0000029581 00000 n 
+0000037643 00000 n 
+0000037800 00000 n 
+0000044048 00000 n 
+0000044146 00000 n 
+0000044249 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+44355
+%%EOF

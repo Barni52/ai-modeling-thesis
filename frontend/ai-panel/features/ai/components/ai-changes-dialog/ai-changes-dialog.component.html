@@ -1,0 +1,78 @@
+@let isLoading = data.$isLoading();
+@let turns = $turns();
+@let files = $files();
+@let selectedFile = $selectedFile();
+@let sideEffects = $sideEffects();
+
+<mm-dialog-header />
+<mm-dialog-content>
+  @if (turns.length === 0) {
+    <div class="empty-state">
+      {{ (isLoading ? "AI.CHANGES.LOADING" : "AI.CHANGES.NO_TURNS") | libTranslate }}
+    </div>
+  } @else {
+    <div class="changes-body">
+      <mm-ai-changes-turn-rail
+        [$turns]="turns"
+        [$anchorTurnId]="$anchorTurnId()"
+        [$coveredTurnIds]="$coveredTurnIds()"
+        [$disabled]="isLoading"
+        (anchorSelected)="onAnchorSelected($event)"
+      />
+
+      <div class="changes-detail">
+        @if (isLoading) {
+          <div class="empty-state">{{ "AI.CHANGES.LOADING" | libTranslate }}</div>
+        } @else if (files.length === 0) {
+          <div class="empty-state">{{ "AI.CHANGES.NO_CHANGES" | libTranslate }}</div>
+        } @else {
+          <div class="file-tabs">
+            @for (file of files; track file.filePath) {
+              <button
+                type="button"
+                class="file-tab"
+                [class.active]="file.filePath === selectedFile?.filePath"
+                [class.created]="file.fileStatus === 'createdInRange'"
+                [class.deleted]="file.fileStatus === 'deletedInRange'"
+                [class.modified]="
+                  file.fileStatus === 'existing' || file.fileStatus === 'movedInRange'
+                "
+                [title]="file.filePath"
+                (click)="selectFile(file.filePath)"
+              >
+                <mm-icon [$iconKey]="fileTabIcon" [$iconSize]="'small'" />
+                <span>{{ fileTabLabel(file.filePath) }}</span>
+              </button>
+            }
+          </div>
+
+          @if (selectedFile; as file) {
+            <mm-ai-changes-file-preview [$file]="file" />
+          }
+
+          @if (sideEffects.length > 0) {
+            <div class="side-effects">
+              <span class="side-effects-label">{{ "AI.CHANGES.SIDE_EFFECTS" | libTranslate }}</span>
+              @for (effect of sideEffects; track $index) {
+                <span class="side-effect"
+                  >{{ effect.tool }}{{ effect.detail ? " (" + effect.detail + ")" : "" }}</span
+                >
+              }
+            </div>
+          }
+        }
+      </div>
+    </div>
+  }
+</mm-dialog-content>
+<mm-dialog-footer>
+  <button
+    type="button"
+    class="revert-button"
+    data-cy="ai-changes-revert"
+    [disabled]="$revertDisabled()"
+    (click)="onRevert()"
+  >
+    {{ $revertLabel() | libTranslate }}
+  </button>
+</mm-dialog-footer>

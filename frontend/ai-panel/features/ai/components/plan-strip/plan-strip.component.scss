@@ -1,0 +1,373 @@
+@use "colors" as *;
+@use "constants" as *;
+
+:host {
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 auto;
+  min-height: 0;
+  max-height: 50%;
+
+  --ai-mode-agent-accent: #b45309;
+}
+
+.strip {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  margin: $half-space $half-space 0;
+  background-color: $surface-color;
+  border: 1px solid $border-color;
+  border-left: 3px solid $secondary-color;
+  border-radius: $border-radius;
+  overflow: hidden;
+
+  &.is-executing {
+    border-left-color: var(--ai-mode-agent-accent);
+  }
+
+  &.is-complete {
+    border-left-color: $badge-text-color-success;
+    background-color: $badge-background-color-success;
+  }
+}
+
+.head {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: $quarter-space;
+  padding: $quarter-space $half-space;
+}
+
+.summary {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: $half-space;
+  padding: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: $normal-font-size;
+  color: inherit;
+  text-align: left;
+}
+
+.strip-title {
+  flex: none;
+  font-weight: $font-weight-bolder;
+  white-space: nowrap;
+}
+
+.strip.is-executing .strip-title {
+  color: var(--ai-mode-agent-accent);
+}
+
+.strip.is-complete .strip-title {
+  color: $badge-text-color-success;
+}
+
+.summary-detail {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: $hint-color;
+}
+
+.count {
+  flex: none;
+  font-size: $normal-font-size;
+  opacity: 0.7;
+}
+
+.chevron {
+  flex: none;
+}
+
+.link {
+  flex: none;
+  padding: 0 $quarter-space;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: $normal-font-size;
+  color: $secondary-color;
+  white-space: nowrap;
+
+  &:hover {
+    text-decoration: underline;
+  }
+
+  &.danger {
+    color: $negative-color;
+  }
+}
+
+.dismiss {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $hover-color;
+  }
+}
+
+.progress {
+  flex: none;
+  height: 3px;
+  background-color: $border-color-light;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: var(--ai-mode-agent-accent);
+  transition: width 300ms ease;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: $half-space;
+  border-top: 1px solid $border-color-light;
+}
+
+.body-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: min(320px, 35vh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.goal {
+  margin: 0 0 $half-space;
+  font-size: $normal-font-size;
+  color: $hint-color;
+}
+
+.goal-label {
+  font-weight: $font-weight-bolder;
+  color: $on-surface-color;
+}
+
+.step-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: $half-space;
+  padding: $quarter-space 0;
+  font-size: $normal-font-size;
+}
+
+.step-number {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid $border-color;
+  border-radius: 50%;
+  box-sizing: border-box;
+  font-size: 10px;
+  font-weight: $font-weight-bolder;
+  color: $hint-color;
+}
+
+.step-label {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.45;
+}
+
+.foot {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: $half-space;
+  margin-top: $half-space;
+}
+
+.foot-spacer {
+  flex: 1;
+}
+
+.execute {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: $quarter-space;
+  height: 24px;
+  padding: 0 $half-space;
+  background-color: $secondary-color;
+  color: $on-secondary-color;
+  border: 1px solid $secondary-color;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: $normal-font-size;
+
+  &:hover {
+    background-color: $button-hover-color;
+  }
+
+  &:disabled {
+    opacity: $disabled-opacity;
+    cursor: default;
+  }
+}
+
+.todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: $half-space;
+  padding: $quarter-space 0;
+  font-size: $normal-font-size;
+
+  &.status-done .todo-label {
+    opacity: 0.6;
+    text-decoration: line-through;
+  }
+
+  &.status-pending .todo-label {
+    opacity: 0.8;
+  }
+}
+
+.todo-label {
+  flex: 1;
+  min-width: 0;
+}
+
+.dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1px solid $border-color;
+  box-sizing: border-box;
+
+  &.dot-active {
+    background-color: var(--ai-mode-agent-accent);
+    border-color: var(--ai-mode-agent-accent);
+  }
+}
+
+.strip.is-loading .head .dot-active {
+  animation: plan-strip-pulse 1.4s ease-in-out infinite;
+}
+
+@keyframes plan-strip-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--ai-mode-agent-accent) 35%, transparent);
+  }
+
+  50% {
+    box-shadow: 0 0 0 4px transparent;
+  }
+}
+
+.plan-markdown {
+  font-size: $normal-font-size;
+  line-height: 1.5;
+
+  ::ng-deep {
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      margin: $half-space 0 $quarter-space;
+      line-height: 1.25;
+      font-weight: $font-weight-bolder;
+    }
+
+    h1:first-child,
+    h2:first-child,
+    h3:first-child {
+      margin-top: 0;
+    }
+
+    h1,
+    h2 {
+      font-size: 1.15em;
+    }
+
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-size: 1em;
+    }
+
+    p {
+      margin: $half-space 0;
+    }
+
+    ul,
+    ol {
+      margin: $half-space 0;
+      padding-left: 24px;
+    }
+
+    li {
+      margin: $quarter-space 0;
+    }
+
+    a {
+      color: $secondary-color;
+    }
+
+    code {
+      font-family: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
+      font-size: 0.85em;
+      background-color: rgba(135, 131, 120, 0.15);
+      padding: 1px 4px;
+      border-radius: 4px;
+      overflow-wrap: anywhere;
+    }
+
+    pre {
+      margin: $half-space 0;
+      padding: $half-space;
+      border-radius: 6px;
+      background-color: rgba(135, 131, 120, 0.12);
+      overflow-x: auto;
+
+      code {
+        display: block;
+        padding: 0;
+        background: none;
+        white-space: pre-wrap;
+      }
+    }
+  }
+}

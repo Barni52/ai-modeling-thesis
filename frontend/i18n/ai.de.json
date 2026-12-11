@@ -1,0 +1,90 @@
+{
+  "AI": {
+    "TITLE": "Merlin KI-Assistent",
+    "EMPTY_STATE": {
+      "GREETING": "Wie kann Merlin helfen?",
+      "SUBTITLE": "Fragen Sie etwas zu Ihrem Modell – oder lassen Sie mich die Änderungen für Sie vornehmen."
+    },
+    "CHAT_INPUT": {
+      "ATTACH_FILES": "Dateien anhängen",
+      "COMING_SOON": "(demnächst verfügbar)",
+      "FILE_TOO_LARGE": "Einige Dateien überschritten das Limit von 25 MB und wurden nicht angehängt.",
+      "MODE": "Modus",
+      "MODEL_PICKER": {
+        "CONNECT": "Verbinden",
+        "NO_MATCHES": "Keine Modelle gefunden für „{{filter}}“.",
+        "SEARCH_MODELS": "Modelle durchsuchen"
+      },
+      "MODES": {
+        "AGENT": {
+          "DESCRIPTION": "Konfiguriert Produkte, erstellt Angebote und bearbeitet Datensätze in Ihrem Auftrag.",
+          "NAME": "Agentisch",
+          "SHORT": "Agent"
+        },
+        "PLAN": {
+          "DESCRIPTION": "Entwirft eine Konfiguration oder einen Preisplan und wartet auf Ihre Freigabe.",
+          "NAME": "Planen",
+          "SHORT": "Planen"
+        },
+        "READ": {
+          "DESCRIPTION": "Durchsucht Angebote, Konfigurationen und Preisdaten. Ändert nichts.",
+          "NAME": "Nur Lesen",
+          "SHORT": "Lesen"
+        }
+      },
+      "PLACEHOLDER": {
+        "TYPE_MESSAGE": "Geben Sie hier Ihre Nachricht ein…",
+        "WAITING": "Warten, bis die KI fertig ist…"
+      },
+      "REMOVE_ATTACHMENT": "Anhang entfernen",
+      "SELECT_MODEL": "Modell auswählen",
+      "SEND": "Senden",
+      "SEND_ENTER": "Senden (Eingabetaste)",
+      "STOP": "Generierung stoppen",
+      "TYPE_A_MESSAGE": "Nachricht eingeben"
+    },
+    "CHANGES": {
+      "TITLE": "KI-Änderungen",
+      "OPEN_TOOLTIP": "KI-Änderungen überprüfen",
+      "BEFORE": "Vorher",
+      "AFTER": "Nachher",
+      "CONFIRM": "Bestätigen",
+      "FEATURE_STRUCTURE": "Feature-Struktur",
+      "RULES": "Regeln",
+      "STRUCTURAL_RULES": "Strukturregeln",
+      "SIDE_EFFECTS": "Ebenfalls in diesen Schritten (nicht zurücknehmbar):",
+      "MANUAL_DRIFT_WARNING": "Diese Datei wurde nach der letzten KI-Änderung manuell bearbeitet. Manuelle Änderungen sind markiert und würden durch ein Zurücksetzen rückgängig gemacht.",
+      "NO_TURNS": "Noch keine KI-Änderungen aufgezeichnet.",
+      "NO_CHANGES": "Keine Änderungen.",
+      "LOADING": "Änderungen werden geladen…",
+      "REVERT": "Zurücksetzen",
+      "REVERT_CONFIRM": {
+        "TITLE": "KI-Änderungen zurücksetzen",
+        "MESSAGE": "Das Modell wird auf den Stand vor den ausgewählten Änderungen zurückgesetzt. {{count}} manuelle Änderung(en) in den betroffenen Dateien werden ebenfalls rückgängig gemacht. Übersetzungstabellen und Regressionstests werden nicht wiederhergestellt.",
+        "CONFIRM_BUTTON": "Zurücksetzen"
+      },
+      "REVERT_FAILED": {
+        "TITLE": "Zurücksetzen fehlgeschlagen",
+        "MESSAGE": "Das Zurücksetzen wurde nicht abgeschlossen: {{reason}}. Die betroffenen Schritte sind als fehlgeschlagen markiert - nach Behebung der Ursache kann es erneut versucht werden."
+      },
+      "NOTICE": "KI-Änderungen wurden zurückgesetzt",
+      "STATUS": {
+        "ADDED": "Hinzugefügt",
+        "REMOVED": "Entfernt",
+        "CHANGED": "Geändert",
+        "UNCHANGED": "Unverändert",
+        "MANUAL": "Manuelle Änderung"
+      }
+    },
+    "MCP": {
+      "COPY_URL_TOOLTIP": "MCP-URL für Claude Code kopieren"
+    },
+    "PLAN": {
+      "CLEAR": "Plan löschen",
+      "COMPLETE": "Plan abgeschlossen",
+      "DISMISS": "Ausblenden",
+      "EXECUTE": "Plan ausführen",
+      "EXECUTE_INSTRUCTION": "Führe den Plan aus."
+    }
+  }
+}

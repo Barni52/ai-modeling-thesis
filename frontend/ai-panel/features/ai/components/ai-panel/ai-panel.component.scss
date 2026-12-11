@@ -1,0 +1,133 @@
+@use "colors" as *;
+@use "constants" as *;
+@use "mixins" as *;
+
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+mm-expansion-panel {
+  flex: 1 1 auto;
+  min-height: 0;
+  margin: $half-space;
+  background: $surface-color;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  @include shadow-small();
+
+  --expansion-panel-body-max-height: none;
+  --expansion-panel-header-background: #{$surface-color};
+  --expansion-panel-header-padding-left: #{$half-space};
+  --expansion-panel-header-padding-right: #{$half-space};
+  --expansion-panel-header-padding-top: #{$half-space};
+  --expansion-panel-header-padding-bottom: #{$half-space};
+  --expansion-panel-header-border-bottom: 1px solid #{$border-color};
+}
+
+mm-ai-chat-view {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.header {
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: $half-space;
+  min-height: 28px;
+}
+
+.title {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: $quarter-space;
+  min-width: 0;
+  font-weight: bold;
+
+  mm-icon {
+    flex: none;
+  }
+}
+
+.title-text {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.header-actions {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: $quarter-space;
+}
+
+.changes-chip {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: $quarter-space;
+  height: 24px;
+  padding: 0 $half-space;
+  background-color: $table-action-hover-color;
+  border: 1px solid $info-border-color;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: $small-font-size;
+  white-space: nowrap;
+  color: $secondary-color;
+
+  &:hover {
+    background-color: $table-hover-color;
+  }
+}
+
+.menu-trigger {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $hover-color;
+  }
+
+  ::ng-deep .overlay-trigger {
+    display: flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+:host ::ng-deep {
+  [data-cy="expansion-panel-header"] {
+    border-top-left-radius: $border-radius;
+    border-top-right-radius: $border-radius;
+  }
+
+  [data-cy="expansion-panel-body"] {
+    border-bottom-left-radius: $border-radius;
+    border-bottom-right-radius: $border-radius;
+  }
+
+  button {
+    display: flex;
+    align-items: center;
+    justify-items: center;
+  }
+  .mat-icon {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
+}

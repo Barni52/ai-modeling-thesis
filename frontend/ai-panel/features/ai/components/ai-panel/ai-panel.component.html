@@ -1,0 +1,39 @@
+@if ($llmActive()) {
+  <mm-expansion-panel
+    [$panelId]="panelId"
+    [$resizable]="$resizableData()"
+    [$expandedFallback]="false"
+  >
+    <div panel-header class="header">
+      <span class="title">
+        <mm-icon [$iconKey]="'mm_ai'" />
+        <span class="title-text">{{ "AI.TITLE" | libTranslate }}</span>
+      </span>
+      <div class="header-actions">
+        @if ($unreviewedChangeCount() > 0) {
+          <button
+            type="button"
+            class="changes-chip"
+            [title]="'AI.CHANGES.OPEN_TOOLTIP' | libTranslate"
+            (mousedown)="$event.stopPropagation()"
+            (click)="$event.stopPropagation(); openChanges()"
+          >
+            <mm-icon [$iconKey]="'mm_reset_changes_action'" [$iconSize]="'small'" />
+            <span>{{ $unreviewedChangeText() | libTranslate }}</span>
+          </button>
+        }
+        <mm-list-menu
+          class="menu-trigger"
+          [$menuItems]="menuItems"
+          [$overlayPosition]="'BOTTOM_LEFT'"
+          [title]="'AI.MENU.MORE' | libTranslate"
+          (mousedown)="$event.stopPropagation()"
+          (click)="$event.stopPropagation()"
+        >
+          <mm-icon [$iconKey]="'mm_ellipsis'" />
+        </mm-list-menu>
+      </div>
+    </div>
+    <mm-ai-chat-view panel-content />
+  </mm-expansion-panel>
+}

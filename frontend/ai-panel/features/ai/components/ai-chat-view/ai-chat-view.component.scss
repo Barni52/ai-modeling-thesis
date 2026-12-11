@@ -1,0 +1,28 @@
+@use "constants" as *;
+@use "colors" as *;
+
+:host {
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background-color: $surface-color;
+}
+
+mm-chat-container {
+  flex: 1;
+  min-height: 0;
+}
+
+.input-container {
+  flex-shrink: 0;
+  align-items: center;
+  padding: $half-space;
+  border-top: 1px solid $border-color;
+  background-color: $surface-color;
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+}

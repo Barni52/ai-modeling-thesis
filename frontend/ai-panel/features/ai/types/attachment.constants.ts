@@ -1,0 +1,53 @@
+export const ACCEPTED_ATTACHMENT_EXTENSIONS: readonly string[] = [
+  ".pdf",
+  ".doc",
+  ".docx",
+  ".xls",
+  ".xlsx",
+  ".csv",
+  ".ppt",
+  ".pptx",
+  ".txt",
+  ".md",
+  ".rtf",
+  ".json",
+  ".xml",
+  ".html",
+  ".htm",
+  ".odt",
+  ".ods",
+  ".odp",
+];
+
+export const MAX_ATTACHMENT_BYTES = 25 * 1024 * 1024;
+
+export const FALLBACK_ATTACHMENT_ICON = "mm_file_generic";
+
+export const ATTACHMENT_ICON_BY_EXTENSION: Record<string, string> = {
+  pdf: "mm_pdf",
+  doc: "mm_word",
+  docx: "mm_word",
+  odt: "mm_word",
+  rtf: "mm_file_generic",
+  xls: "mm_excel",
+  xlsx: "mm_excel",
+  ods: "mm_excel",
+  csv: "mm_excel",
+  ppt: "mm_powerpoint",
+  pptx: "mm_powerpoint",
+  odp: "mm_powerpoint",
+  txt: "mm_file_generic",
+  md: "mm_file_generic",
+  json: "mm_code",
+  xml: "mm_code",
+  html: "mm_code",
+  htm: "mm_code",
+  png: "mm_image",
+  jpg: "mm_image",
+  jpeg: "mm_image",
+  gif: "mm_image",
+  webp: "mm_image",
+  bmp: "mm_image",
+  svg: "mm_image",
+  zip: "mm_filetype_zip",
+};

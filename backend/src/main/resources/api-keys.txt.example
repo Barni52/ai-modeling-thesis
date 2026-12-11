@@ -1,0 +1,13 @@
+# Copy this file to  api-keys.txt  (same folder) and fill in your key(s).
+# The run.bat / run.sh launchers create it from this template automatically.
+
+# Paste the key for the provider(s) you want to test:
+llm.anthropic.api-key=
+#llm.openai.api-key=
+#llm.deepseek.api-key=
+#llm.gemini.api-key=        (this is the Google Gemini key)
+
+# Default provider/model used when a request doesn't name one.
+# Must be enabled in application.properties and have a key above. Do not leave blank.
+llm.default.provider=ANTHROPIC
+llm.default.model=claude-haiku-4-5

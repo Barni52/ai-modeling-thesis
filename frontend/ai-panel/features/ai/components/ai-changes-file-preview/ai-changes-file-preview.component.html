@@ -1,0 +1,75 @@
+@let file = $file();
+@let selectedSection = $selectedSection();
+
+@if (file.manualDrift) {
+  <mm-inline-banner [$type]="'WARNING'">
+    {{ "AI.CHANGES.MANUAL_DRIFT_WARNING" | libTranslate }}
+  </mm-inline-banner>
+}
+
+<div class="section-tabs">
+  <button
+    type="button"
+    class="section-tab"
+    [class.active]="selectedSection === 'structure'"
+    (click)="selectSection('structure')"
+  >
+    <span>{{ "AI.CHANGES.FEATURE_STRUCTURE" | libTranslate }}</span>
+    <span class="section-count">{{ $structureCount() }}</span>
+  </button>
+  <button
+    type="button"
+    class="section-tab"
+    [class.active]="selectedSection === 'rules'"
+    (click)="selectSection('rules')"
+  >
+    <span>{{ "AI.CHANGES.RULES" | libTranslate }}</span>
+    <span class="section-count">{{ $rulesCount() }}</span>
+  </button>
+  <button
+    type="button"
+    class="section-tab"
+    [class.active]="selectedSection === 'structuralRules'"
+    (click)="selectSection('structuralRules')"
+  >
+    <span>{{ "AI.CHANGES.STRUCTURAL_RULES" | libTranslate }}</span>
+    <span class="section-count">{{ $structuralRulesCount() }}</span>
+  </button>
+</div>
+
+@switch (selectedSection) {
+  @case ("structure") {
+    <section class="preview-section">
+      <mm-ai-changes-structure-section [$rows]="file.structure" />
+    </section>
+  }
+  @case ("rules") {
+    <section class="preview-section">
+      @for (rule of file.rules; track rule.id) {
+        <mm-ai-changes-rule-row [$rule]="rule" />
+      } @empty {
+        <div class="section-empty">{{ "AI.CHANGES.NO_CHANGES" | libTranslate }}</div>
+      }
+    </section>
+  }
+  @case ("structuralRules") {
+    <section class="preview-section">
+      @if (file.structuralRules.length > 0) {
+        <div class="structural-rules">
+          @for (structural of file.structuralRules; track $index) {
+            <span
+              class="structural-chip"
+              [class]="structural.status"
+              [title]="structural.detail ?? ''"
+            >
+              <mm-icon [$iconKey]="structuralRuleIcons[structural.type]" [$iconSize]="'small'" />
+              <span>{{ structural.relatedName }}</span>
+            </span>
+          }
+        </div>
+      } @else {
+        <div class="section-empty">{{ "AI.CHANGES.NO_CHANGES" | libTranslate }}</div>
+      }
+    </section>
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "AI": {
+    "TITLE": "Merlin AI Assistant",
+    "EMPTY_STATE": {
+      "GREETING": "How can Merlin help?",
+      "SUBTITLE": "Ask about your model, or let me make the changes for you."
+    },
+    "CHAT_INPUT": {
+      "ATTACH_FILES": "Attach files",
+      "COMING_SOON": "(coming soon)",
+      "FILE_TOO_LARGE": "Some files exceeded the 25 MB size limit and were not attached.",
+      "MODE": "Mode",
+      "MODEL_PICKER": {
+        "CONNECT": "Connect",
+        "NO_MATCHES": "No models match “{{filter}}”.",
+        "SEARCH_MODELS": "Search models"
+      },
+      "MODES": {
+        "AGENT": {
+          "DESCRIPTION": "Configures products, builds quotes, and edits records on your behalf.",
+          "NAME": "Agentic",
+          "SHORT": "Agent"
+        },
+        "PLAN": {
+          "DESCRIPTION": "Drafts a configuration or pricing plan and waits for your approval.",
+          "NAME": "Plan",
+          "SHORT": "Plan"
+        },
+        "READ": {
+          "DESCRIPTION": "Browses quotes, configurations, and pricing data. Won't change anything.",
+          "NAME": "Read-only",
+          "SHORT": "Read"
+        }
+      },
+      "PLACEHOLDER": {
+        "TYPE_MESSAGE": "Type your message here…",
+        "WAITING": "Waiting for the AI to finish…"
+      },
+      "REMOVE_ATTACHMENT": "Remove attachment",
+      "SELECT_MODEL": "Select model",
+      "SEND": "Send",
+      "SEND_ENTER": "Send (Enter)",
+      "STOP": "Stop generating",
+      "TYPE_A_MESSAGE": "Type a message",
+      "DROP_FILES": "Drop files to attach"
+    },
+    "CHANGES": {
+      "TITLE": "AI changes",
+      "OPEN_TOOLTIP": "Review AI changes",
+      "BEFORE": "Before",
+      "AFTER": "After",
+      "CONFIRM": "Confirm",
+      "SHOW_UNCHANGED": "Show unchanged elements",
+      "FEATURE_STRUCTURE": "Feature structure",
+      "RULES": "Rules",
+      "STRUCTURAL_RULES": "Structural rules",
+      "SIDE_EFFECTS": "Also in these turns (not revertible):",
+      "MANUAL_DRIFT_WARNING": "This file was edited manually after the last AI change. Manual edits are marked and would be undone by a revert.",
+      "TURNS_TITLE": "Turns · newest first",
+      "FILE_COUNT": "{{count}} files",
+      "FILE_COUNT_ONE": "1 file",
+      "UNCONFIRMED": "Unconfirmed",
+      "NOT_REVERTIBLE": "Not revertible",
+      "REVERTED_BADGE": "Reverted",
+      "REVERT_FAILED_BADGE": "Revert failed",
+      "REVERT_HINT": "Model returns to its state before this turn",
+      "NO_TURNS": "No AI changes recorded yet.",
+      "NO_CHANGES": "No changes.",
+      "LOADING": "Loading changes…",
+      "REVERT": "Revert",
+      "REVERT_COUNT": "Revert {{count}} turns",
+      "REVERT_COUNT_ONE": "Revert 1 turn",
+      "REVERT_CONFIRM": {
+        "TITLE": "Revert AI changes",
+        "MESSAGE": "This restores the model to its state from before the selected changes. {{count}} manual edit(s) in the affected files will also be undone. Localization tables and regression tests are not restored.",
+        "CONFIRM_BUTTON": "Revert"
+      },
+      "REVERT_FAILED": {
+        "MESSAGE": "The revert did not complete: {{reason}}. The affected turns are marked as failed - you can retry once the cause is resolved."
+      },
+      "NOTICE": "AI changes were reverted",
+      "UNREVIEWED": "{{count}} changes",
+      "UNREVIEWED_ONE": "1 change",
+      "STATUS": {
+        "ADDED": "Added",
+        "REMOVED": "Removed",
+        "CHANGED": "Changed",
+        "UNCHANGED": "Unchanged",
+        "MANUAL": "Manual edit"
+      }
+    },
+    "MCP": {
+      "COPY_URL_TOOLTIP": "Copy MCP URL for Claude Code"
+    },
+    "MENU": {
+      "MORE": "More actions"
+    },
+    "PLAN": {
+      "CLEAR": "Clear plan",
+      "COMPLETE": "Plan complete",
+      "DISMISS": "Dismiss",
+      "EXECUTE": "Execute plan",
+      "EXECUTE_INSTRUCTION": "Execute the plan.",
+      "EXECUTING": "Executing plan",
+      "GOAL": "Goal",
+      "READY": "Plan ready",
+      "REVIEW_CHANGES": "Review changes",
+      "STEP_COUNT": "{{count}} steps",
+      "STEP_COUNT_ONE": "1 step",
+      "VIEW_MARKDOWN": "View markdown",
+      "VIEW_STEPS": "View steps"
+    },
+    "CLEAR_CHAT_TOOLTIP": "Clear chat",
+    "ERRORS": {
+      "CHANGES_ACKNOWLEDGE_FAILED": "The AI changes could not be confirmed. They stay listed as unconfirmed.",
+      "CHANGES_LOAD_FAILED": "The list of AI changes could not be loaded.",
+      "CHANGES_PREVIEW_FAILED": "The preview for the selected AI changes could not be loaded.",
+      "CLEAR_FAILED": "The chat history could not be cleared on the server. It may reappear after a reload.",
+      "HISTORY_FAILED": "The chat history could not be loaded.",
+      "MODELS_FAILED": "The list of available AI models could not be loaded. Sending messages stays disabled until it is.",
+      "PLAN_CLEAR_FAILED": "The plan could not be cleared.",
+      "SEND_FAILED": "The AI could not process your message. Your text has been put back so you can try again.",
+      "STOP_FAILED": "The AI response could not be stopped."
+    }
+  }
+}

@@ -1,0 +1,149 @@
+@let stage = $stage();
+@let isExpanded = $isExpanded();
+@let isResponseLoading = $isResponseLoading();
+@let doneCount = $doneCount();
+@let total = $total();
+
+@if (stage !== "none") {
+  <div
+    class="strip"
+    [class.is-executing]="stage === 'executing'"
+    [class.is-complete]="stage === 'complete'"
+    [class.is-loading]="isResponseLoading"
+  >
+    <div class="head">
+      <button
+        type="button"
+        class="summary"
+        [attr.aria-expanded]="isExpanded"
+        (click)="toggleExpanded()"
+      >
+        @switch (stage) {
+          @case ("ready") {
+            <mm-icon [$iconKey]="'mm_compass'" [$iconSize]="'small'" />
+            <span class="strip-title">{{ "AI.PLAN.READY" | libTranslate }}</span>
+            <span class="summary-detail"></span>
+            @if ($stepCountText(); as stepCountText) {
+              <span class="count">{{ stepCountText | libTranslate }}</span>
+            }
+          }
+          @case ("executing") {
+            <span class="dot dot-active"></span>
+            <span class="strip-title">{{ "AI.PLAN.EXECUTING" | libTranslate }}</span>
+            <span class="summary-detail">{{ $currentTodo()?.label }}</span>
+            @if (total > 0) {
+              <span class="count">{{ doneCount }}/{{ total }}</span>
+            }
+          }
+          @case ("complete") {
+            <mm-icon [$iconKey]="'mm_check_success'" [$iconSize]="'small'" />
+            <span class="strip-title">{{ "AI.PLAN.COMPLETE" | libTranslate }}</span>
+            <span class="summary-detail"></span>
+            <span class="count">{{ doneCount }}/{{ total }}</span>
+          }
+        }
+        <mm-icon
+          class="chevron"
+          [$iconKey]="isExpanded ? 'mm_chevron_up' : 'mm_chevron_down'"
+          [$iconSize]="'small'"
+        />
+      </button>
+      @if (stage === "complete") {
+        <button type="button" class="link" (click)="reviewChanges()">
+          {{ "AI.PLAN.REVIEW_CHANGES" | libTranslate }}
+        </button>
+        <button
+          type="button"
+          class="dismiss"
+          [title]="'AI.PLAN.DISMISS' | libTranslate"
+          (click)="dismiss()"
+        >
+          <mm-icon [$iconKey]="'mm_close'" [$iconSize]="'small'" />
+        </button>
+      }
+    </div>
+    @if (stage === "executing") {
+      <div class="progress">
+        <div class="progress-fill" [style.width.%]="$progressPercent()"></div>
+      </div>
+    }
+    @if (isExpanded) {
+      <div class="body">
+        <div class="body-scroll">
+          @if (stage === "ready") {
+            @if ($showsStepList()) {
+              @if ($goal(); as goal) {
+                <p class="goal">
+                  <span class="goal-label">{{ "AI.PLAN.GOAL" | libTranslate }}:</span>
+                  {{ goal }}
+                </p>
+              }
+              <ol class="step-list">
+                @for (step of $steps(); track $index) {
+                  <li class="step-item">
+                    <span class="step-number">{{ $index + 1 }}</span>
+                    <span class="step-label">{{ step }}</span>
+                  </li>
+                }
+              </ol>
+            } @else {
+              <div class="plan-markdown" [innerHTML]="$planDoc() | markdown"></div>
+            }
+          } @else if (total === 0) {
+            <ol class="step-list">
+              @for (step of $steps(); track $index) {
+                <li class="step-item">
+                  <span class="step-number">{{ $index + 1 }}</span>
+                  <span class="step-label">{{ step }}</span>
+                </li>
+              }
+            </ol>
+          } @else {
+            <ul class="todo-list">
+              @for (item of $todos(); track $index) {
+                <li class="todo-item" [class]="'status-' + item.status">
+                  @switch (item.status) {
+                    @case ("done") {
+                      <mm-icon [$iconKey]="'mm_check_success'" [$iconSize]="'small'" />
+                    }
+                    @case ("active") {
+                      <span class="dot dot-active"></span>
+                    }
+                    @default {
+                      <span class="dot"></span>
+                    }
+                  }
+                  <span class="todo-label">{{ item.label }}</span>
+                </li>
+              }
+            </ul>
+          }
+        </div>
+        @if (stage === "ready") {
+          <div class="foot">
+            <button
+              type="button"
+              class="execute"
+              [disabled]="isResponseLoading"
+              (click)="execute()"
+            >
+              <mm-icon [$iconKey]="'mm_bolt_white'" [$iconSize]="'small'" />
+              <span>{{ "AI.PLAN.EXECUTE" | libTranslate }}</span>
+            </button>
+            @if ($hasSteps()) {
+              <button type="button" class="link" (click)="toggleMarkdownView()">
+                {{
+                  ($showsMarkdown() ? "AI.PLAN.VIEW_STEPS" : "AI.PLAN.VIEW_MARKDOWN") | libTranslate
+                }}
+              </button>
+            }
+            <span class="foot-spacer"></span>
+            <button type="button" class="link danger" (click)="clear()">
+              {{ "AI.PLAN.CLEAR" | libTranslate }}
+            </button>
+          </div>
+        }
+      </div>
+    }
+  </div>
+}

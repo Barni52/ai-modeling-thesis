@@ -1,0 +1,50 @@
+@use "colors" as *;
+@use "constants" as *;
+
+:host {
+  display: flex;
+  flex-direction: column;
+  padding: 2px $half-space;
+  box-shadow: inset 3px 0 0 0 transparent;
+
+  &.added {
+    box-shadow: inset 3px 0 0 0 $positive-color;
+  }
+
+  &.removed {
+    box-shadow: inset 3px 0 0 0 $negative-color;
+
+    .gloss {
+      text-decoration: line-through;
+    }
+  }
+
+  &.changed {
+    box-shadow: inset 3px 0 0 0 $warning-color;
+  }
+
+  &.manual {
+    box-shadow: inset 3px 0 0 0 $info-color;
+  }
+}
+
+.gloss {
+  overflow-wrap: anywhere;
+}
+
+.rule-graphs {
+  display: flex;
+  flex-direction: column;
+  gap: $quarter-space;
+
+  mm-chat-rule.graph-rendered ::ng-deep .chat-rule-caption {
+    display: none;
+  }
+}
+
+.graph-label {
+  font-size: 0.8em;
+  font-weight: $font-weight-bolder;
+  text-transform: uppercase;
+  opacity: 0.7;
+}

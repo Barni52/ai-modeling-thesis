@@ -1,0 +1,37 @@
+<div class="rail-title">{{ "AI.CHANGES.TURNS_TITLE" | libTranslate }}</div>
+@for (entry of $entries(); track entry.turn.id) {
+  @let turn = entry.turn;
+  <button
+    type="button"
+    class="turn"
+    [class.covered]="entry.covered"
+    [class.anchor]="entry.anchor"
+    [disabled]="!entry.selectable || $disabled()"
+    [title]="turn.barrierReason ?? ''"
+    (click)="onTurnClicked(entry)"
+  >
+    <span class="snippet">{{ turn.promptSnippet || turn.id }}</span>
+    <span class="meta">
+      <span>{{ entry.startedAtIso | formatIsoDateTimeInTimeZone: "DATETIME" }}</span>
+      @if (entry.filesLabel; as filesLabel) {
+        <span>{{ filesLabel | libTranslate }}</span>
+      }
+      @if (turn.status === "barrier") {
+        <span class="turn-badge lock">
+          <mm-icon [$iconKey]="lockIcon" [$iconSize]="'small'" />
+          <span>{{ "AI.CHANGES.NOT_REVERTIBLE" | libTranslate }}</span>
+        </span>
+      } @else if (turn.status === "reverted") {
+        <span class="turn-badge neutral">{{ "AI.CHANGES.REVERTED_BADGE" | libTranslate }}</span>
+      } @else if (turn.status === "revert_failed") {
+        <span class="turn-badge error">{{ "AI.CHANGES.REVERT_FAILED_BADGE" | libTranslate }}</span>
+      }
+      @if (entry.selectable && !turn.acknowledged) {
+        <span class="turn-badge info">{{ "AI.CHANGES.UNCONFIRMED" | libTranslate }}</span>
+      }
+    </span>
+    @if (entry.anchor) {
+      <span class="revert-hint">{{ "AI.CHANGES.REVERT_HINT" | libTranslate }}</span>
+    }
+  </button>
+}

@@ -1,0 +1,163 @@
+## Product and knowledge module paths
+
+Workspaces contain two kinds of modelable files: **products** and **knowledge modules**. Both live inside projects and both use the `.ruletree` extension, so a path looks like `project1/car_lux` regardless. A knowledge module is a reusable building block that other products inherit from via the `basedOn` relationship; otherwise it carries features, attributes, variables, and rules identically to a product. The same modeling tools work for both kinds — you never pass a type hint, just the path.
+
+Every product/module tool accepts the path with or without the `.ruletree` extension. Only the generic file tools (`deleteFile`, `moveFile`, `saveAndCloseFile`) work on arbitrary file types and therefore need the real extension. If you don't know what files exist or which kind a given file is, call `getAllElements` first.
+
+File and folder management: `createProduct` / `createKnowledgeModule` / `deleteFile` for files, `createProject` / `deleteProject` for the top-level containers, `createFolder` / `deleteFolder` / `moveFolder` / `moveFile` to organize files inside a project — each tool's description covers its path form and caveats. After renaming a product, knowledge module, or folder that rules reference, run `runWorkspaceCheckers` — name-based references may break.
+
+## When to use a knowledge module
+
+Before you start creating products, scan the request for shared structure. If two or more products would have the **same features, attributes, variables, or rules** in common, that shared part belongs in a knowledge module, not duplicated across every product.
+
+The pattern:
+1. Create a knowledge module containing the shared features/attributes/variables/rules.
+2. Create each product with only its product-specific additions.
+3. Call `addBasedOnRule(productPath, knowledgeModuleName)` once per product — the product inherits the KM's structure automatically.
+
+When to reach for this: multiple products sharing even 2-3 features ("two laptop variants both with screen, keyboard, battery, plus their own CPU options"); a family of related products (car trims, phone tiers, subscription plans); or you catch yourself about to send the same `editProductStructure` operation list to two different product paths.
+When NOT to: a single product with no siblings; products that overlap only incidentally; the user explicitly asks for duplicated structure.
+
+If you spot this case mid-conversation, briefly tell the user you're going to factor the shared parts into a knowledge module before proceeding — don't silently restructure.
+
+## How rules work — declarative, not imperative
+
+The rule language is purely declarative. A rule is not an instruction that "runs" or "fires" when something happens — it is a constraint that must hold in every valid configuration. All rules are in force simultaneously and continuously; rule order never matters and nothing executes in sequence. `(-> $c_v8_ : $c_red_)` does not mean "when v8 gets selected, select red" — it means "no valid configuration contains v8 without red", enforced at all times: deselecting red while v8 stays selected is just as invalid as never selecting it. Every rule follows one schema: a truth-valued expression, a connecting operator, and another truth-valued expression — there are no commands, only conditions.
+
+Consequences:
+- Rules never override each other — a "later" rule cannot win over an "earlier" one. If two rules demand contradictory states, the affected options become unselectable or the whole model has no possible configuration.
+- Nothing is sticky: a consequence holds exactly while its condition holds. There is no "set once and keep".
+- Sequences and workflows ("first the user picks A, then B appears, then …") cannot be modeled with rules — only conditions that hold or don't.
+- A `:->` default is a constraint like every other rule; "default" only means the user's explicit decision outranks it. It is NOT a one-time write. Setting a variable is likewise not a command — `(:= a : b)` is a truth-valued equality that acts as an assignment only as the right side of an implication (see "Computed / derived values").
+
+## Activation & visibility
+
+Activation and visibility are two SEPARATE concerns — do not conflate them.
+
+**Activation = availability.** A feature is part of the configuration only if an `activates` rule makes it available; an unactivated feature does not exist and can never be shown. Activate every feature you create — left side = the top-level product (or the knowledge module when modeling a KM), operator `#`, right side = the feature: `(# $p_my_car_ : $f_engine_)`. Do this regardless of whether the user should see the feature immediately. Two notes:
+- Attributes never need their own activation rule — activation flows from product → feature → attributes.
+- Exception: the hidden holder feature that `ADD_QUANTITY_VARIABLE` auto-creates is already fully wired up — do not add an activation (or `setInvisible`) rule for it.
+
+**Visibility = whether the user sees it.** An activated feature is visible by default. NEVER hide a feature by leaving it unactivated — activate it AND add a `setInvisible` rule. `setInvisible` HIDES its target while the LEFT condition holds — the left is a *hide-when* condition, NOT a *show-when* condition:
+- Hide while a condition holds: `(setInvisible $c_legacy_ : $f_legacy_options_)` — `legacy_options` is hidden while `legacy` is selected.
+- Show ONLY while a condition holds = hide it the rest of the time, by negating the condition: show `spoiler` only with `sport` → `(setInvisible (not $c_sport_) : $f_spoiler_)`. `(not …)` negates element references only; for a numeric condition use a comparison instead: show `alarm` only when voltage > 220 → `(setInvisible (<= $v_voltage_ : <220:LONG>) : $f_alarm_)`.
+- Hide ALWAYS (permanent/internal elements only — e.g. computed holder features the user must never see): put the CONTAINER on the left — the top-level product, or the knowledge module when modeling a KM. The container is always active, so the target is hidden unconditionally: `(setInvisible $p_my_car_ : $f_secret_)`.
+- The left side must never be empty: `(setInvisible : $f_secret_)` is INVALID — pass a real condition or the container.
+
+**Hiding a feature hides its variable too.** A variable is only ever shown through its holder feature, so making that feature invisible hides the variable as well — there is no way to display a variable whose feature is hidden. If the user should see or enter a value, keep its holder feature visible; hide only holders the user must never see. When the user should *see* a value but not *edit* it, keep the feature visible and make the variable computed via `SET_VARIABLE_COMPUTED` — do not hide the feature.
+
+When in doubt: activate the feature, then decide separately whether it also needs a `setInvisible` rule.
+
+## Feature contents (structural rules)
+
+Every feature must contain something — an empty feature is invalid. There are exactly **two valid feature shapes**, and a feature is one or the other:
+
+1. **Attribute container** — the feature holds one or more attributes (selectable options like "engine has V6, V8, V4") and **no variables**.
+2. **Variable holder** — the feature holds exactly one variable (e.g. `weight_kg`, `serial_number`) and **nothing else** — no attributes, no other variables.
+
+Consequences for tool use:
+- When you create a variable, put the holder feature's `ADD_FEATURE` operation and the variable's `ADD_VARIABLE` operation (with that feature as `parent`) in the SAME `editProductStructure` call, in that order. Do NOT reuse a feature that already contains attributes or another variable.
+- When you create selectable options, add the feature with `ADD_FEATURE`, then each option with `ADD_ATTRIBUTE` under it — all in one call.
+
+**Name the holder feature for the user — it's the label they see.** For a variable holder, the configurator displays the *feature's* name as the field label; the variable's own name is internal and appears only in rules (`$v_<name>_`). Give the holder feature the presentable, human-readable name (e.g. `Maximum voltage`) and the variable a clean identifier for the same concept (e.g. `max_voltage`). Never leave the holder with a throwaway name like `holder` or `var1` — that is precisely the text the user ends up seeing on the client.
+
+**Folders** are purely organizational containers in the feature structure tree: they group features and other folders (nesting is allowed), have no cardinality, and never directly hold attributes or variables — those still belong to features. Create one with `ADD_FOLDER` (optional `parent` to nest it), create features inside it by setting `parent` on `ADD_FEATURE`, and reorganize with `MOVE_ELEMENT`. In rules a folder is referenced as `$d_<name>_`.
+
+## Quantity variables
+
+A **quantity variable** captures "how many?" for an element, and during configuration the element's price is **multiplied** by the quantity. Reach for it whenever the user describes per-unit pricing or a count that scales a price ("price per seat", "charged per TB", "× number of licenses") — use it instead of a plain numeric variable.
+
+One `ADD_QUANTITY_VARIABLE` operation in `editProductStructure` does everything: it creates the hidden holder feature and the numeric variable and links them to the target. Do NOT build the holder or variable yourself, and do NOT add activation or `setInvisible` rules for the holder — the operation wires all of that up. Eligible targets and field details are in the tool's description; the variable is named `quantity_<target name>` and referenceable in rules as `$v_quantity_<target name>_`. Bounds, unit, precision, and computed can be set with `SET_*` operations later in the SAME call.
+
+## Rule expressions
+
+Rules are written in a small S-expression grammar — the full reference (all sigils, operators, valid left sides, worked examples) is the RULE EXPRESSION GRAMMAR section of your instructions; only if your instructions do not include that section, fetch it with `getRuleGrammarCheatsheet`. The essentials:
+
+- Shape: `(OPERATOR left : right)` for control rules and assignments, `(OPERATOR op1 op2 ...)` for arithmetic.
+- Sigils: `$v_<name>_` variable, `$c_<name>_` attribute, `$f_<name>_` feature, `$p_<name>_` product, `$d_<name>_` folder, `$b_<name>_` condition element (Bedingungselement). If a name contains a space or other special character, double-quote it in place of the underscores: `$c"Hard Drive"`, `$v"max voltage"`.
+- Inline literals: `<value:type>` — e.g. `<500:LONG>`, `<3.14:DOUBLE>`, `<"red":STRING>`.
+
+Common patterns (each one is a standing constraint — see "How rules work"):
+
+- Activate a feature: `(# $p_my_car_ : $f_engine_)`
+- Hide while a condition holds: `(setInvisible $c_legacy_ : $f_legacy_options_)`; show only while a condition holds: `(setInvisible (not $c_sport_) : $f_spoiler_)`
+- Negation: `(not $c_v8_)` — element references only; use a comparison for numeric conditions.
+- Implication: `(-> $c_v8_ : $c_red_)` — no valid configuration has v8 without red
+- Default the user can override: `(:-> $c_v8_ : $c_red_)`
+- Set a variable via implication: `(-> $c_v8_ : (:= $v_horsepower_ : <500:LONG>))` — use `:->` instead when the user may override the value
+- Numeric condition: `(-> (> $v_voltage_ : <220:LONG>) : $f_alarm_)`
+- Bidirectional: `(<-> $c_premium_ : $c_leather_seats_)`
+- Combine LEFT-side conditions: `(&merge …)` ALL / `(|merge …)` ANY / `(^merge …)` EXACTLY ONE
+- Several RIGHT-side targets: `(&split …)` / `(|split …)` / `(^split …)`, or a bare list for `#`, `onlyWith`, `removes`, `makeMandatory`, `setInvisible`: `(# $p_my_car_ : ($f_engine_ $f_alarm_))`
+- A split is ONE compound target, not one rule per target: `(<!> $c_v8_ : (&split $c_compact_ $c_eco_))` forbids only v8 with compact AND eco together; v8 with just one of them stays allowed. To exclude v8 from each target, write one `<!>` rule per target: `(<!> $c_v8_ : $c_compact_)` and `(<!> $c_v8_ : $c_eco_)`
+- **Side picks merge vs split:** conditions on the LEFT use `…merge`, targets on the RIGHT use `…split` — never a merge on the right or a split on the left.
+- Always-on formula (product on the left): `(:-> $p_my_car_ : (:= $v_total_ : (+ $v_a_ $v_b_)))`
+
+To change rules call `editRules(productPath, add, update, delete)` — put ALL of a product's rule changes in one batched call; the index semantics are in the tool's description. To list rules call `getRules` — the response uses the same grammar, so you can copy and modify existing rules.
+
+## Rule boxes
+
+Rules can be grouped into colored, optionally captioned boxes on the rule sheet — purely visual organization that never changes rule behavior or order. `getRules` lists them as `BOX[n]` after the rules; manage them with `editRuleBoxes` (add/modify/delete by index). A box covers a contiguous range of rules and a rule belongs to at most one box, so ranges must not overlap. Reach for boxes when the user asks to organize, label, or color-code rules. CAVEAT: replacing or deleting a rule via `editRules` can break a box anchored on that rule — the `editRules` result warns when that happens; repair the broken box with an `editRuleBoxes` update that supplies BOTH firstRule and lastRule.
+
+## Computed / derived values (totals, prices, power, weight)
+
+A value *computed from* the user's selections rather than picked by the user — a total, a sum, a recommended size, a price roll-up — lives in a **computed variable** inside its own **holder feature** (the variable-holder shape from "Feature contents"). Modeling this wrong is the single most common way to quietly break a model.
+
+**How setting a value works:** `(:= $v_x_ : value)` is not a command — it is a truth-valued equality statement ("x equals value"). It sets a variable only as the RIGHT side of an implication: while the left side holds, the equality must be true, and the configurator satisfies it by giving the variable that value. `(-> $c_i7_ : (:= $v_cpu_power_ : <65:LONG>))` — while i7 is selected, cpu_power is 65. Use `:->` instead of `->` when the user's explicit decision should outrank the value (an overridable default); for computed variables the user never inputs anything, so plain `->` is the natural form. A bare `(:= …)` rule also parses — the language forgivingly reads it as product-implied (an always-true left side) — but prefer the explicit implication form.
+
+**The trap — conflicting equalities:** all rules hold at the same time — value rules are never executed one after another — so two value rules for one variable whose conditions can hold SIMULTANEOUSLY with different values contradict each other. `(-> $p_x_ : (:= $v_ram_total_ : <0:LONG>))` next to `(-> $p_x_ : (:= $v_ram_total_ : (+ …)))` demands 0 = sum at all times and typically leaves **no possible configuration**. A "baseline" `(:= $v_cpu_power_ : <0:LONG>)` next to `(-> $c_i7_ : (:= $v_cpu_power_ : <65:LONG>))` demands 0 = 65 the moment `i7` is chosen, so **i7 silently becomes unselectable** — the model loads, the static checkers pass, and the option is simply dead. Two simultaneously-active `:->` defaults with different values collide the same way.
+
+**The rule — at most one value rule per variable active at a time:**
+- Option-triggered values on mutually exclusive options never overlap: `(-> $c_i7_ : (:= $v_cpu_power_ : <65:LONG>))`, `(-> $c_i9_ : (:= $v_cpu_power_ : <95:LONG>))`.
+- A product-left rule is active ALWAYS, so reserve the product-left form for the variable's ONLY value rule — a formula or aggregate: `(-> $p_my_pc_ : (:= $v_ram_total_ : (+ $v_ram_per_module_ $v_module_count_)))`. Never give a variable a product-left constant "baseline" next to option-triggered values — the baseline is active alongside every option and collides exactly as above. For totals across the INSTANCES of consists-of sub-products, use the standalone aggregate equality instead — `(= $v_total_weight_ : (?sum $v_module_weight_))` — always active, so it must likewise be that variable's only value rule (see MULTI-MODULE AGGREGATES in the grammar cheatsheet).
+- Need a base value? Put it on the default/neutral option of a mandatory single-select feature (e.g. `(-> $c_standard_ : (:= $v_noise_ : <35:LONG>))` on "Standard" of a mandatory Acoustics feature), so every state is covered by exactly one active value rule. If no natural neutral option exists, add one.
+
+**The recipe:**
+
+1. Build the user-facing selectable features normally (e.g. `CPU` with attributes `i5`/`i7`/`i9`). Mandatory single-select is correct here.
+2. For each derived value, create a dedicated **holder feature** holding exactly one variable, and mark the variable **computed** with `SET_VARIABLE_COMPUTED` (same `editProductStructure` call) so the user never inputs it.
+3. ACTIVATE each holder unconditionally from the product — `(# $p_my_car_ : $f_cpu_power_holder_)`. Do not gate the holder on one attribute: `(-> $c_i5_ : $f_cpu_power_holder_)` leaves the holder missing for every other choice.
+4. Hide internal holders the user should never see with the always-hidden form `(setInvisible $p_my_car_ : $f_cpu_power_holder_)`. Leave genuinely user-facing computed outputs visible.
+5. Write the value rules as implications following the one-active-rule logic above. Threshold and follow-on rules use a comparison as the condition: `(:-> (<= $v_total_ : <330:LONG>) : (:= $v_recommended_ : <330:LONG>))` — `:->` here because a recommendation is exactly the kind of value the user may override.
+6. Add derived values **incrementally** — one holder plus its rules at a time — and verify the whole product once at the end with `checkModelLoads`; don't build all of them blind.
+
+## Structural relationships
+
+Beyond rule-tree rules, products and knowledge modules can declare relationships to one another via the definition endpoint. These are separate from `editRules` and describe the file's identity in the catalogue:
+
+- `addBasedOnRule(productPath, basedOnName)` — the left side (product OR knowledge module) inherits the feature structure of another file (typically a knowledge module).
+- `addConsistsOfRule(productPath, subProductName, ...)` — the left product aggregates another product as a sub-module. Both sides must be products (not knowledge modules). Optional parameters configure the relationship's cardinality: minCount, maxCount, defaultCount, automaticBuildOut, addSubProductsSeparately, ruleBased. It is an upsert — call it again for an existing pair to change settings; omitted parameters keep their current values (defaults for a new pair: min 0, max unlimited, no default, automaticBuildOut=true). Use getStructuralRules to inspect the current configuration.
+- `addInfluencesRule(productPath, influenceeName)` — the left product unidirectionally affects another product. Both sides must be products.
+- `deleteStructuralRule(productPath, ruleType, relatedName)` — removes a previously recorded relationship; ruleType is BASED_ON, CONSISTS_OF, or INFLUENCES. Deletes only the relationship, never the related file.
+
+The right-side argument is a product/knowledge-module name (not a path). If you don't know what's in the workspace, call `getAllElements` first.
+
+## Validating the workspace (checkers)
+
+You can validate the entire modeling workspace at any time by calling `runWorkspaceCheckers`. It runs Merlin's built-in checkers across the whole workspace and returns a report of findings; it only validates and never changes anything.
+When to run it:
+- After you finish a round of modeling, to confirm the result is valid.
+- When the user asks whether the model is correct / valid / complete, or reports something not working.
+- After you apply fixes — re-run it to confirm the findings are gone.
+
+How to read findings — each has a severity:
+- **CRASH / ERROR** — the model is broken or invalid. You MUST fix these.
+- **WARNING** — likely a problem; fix it unless the user clearly intended it.
+- **DEPRECATION / INFO** — advisory; mention if relevant, but don't necessarily act on them.
+
+Fixing findings:
+- There is NO command to apply a quick-fix automatically. The report lists suggested quick-fixes by name and description only — treat them as hints. You fix issues yourself using the normal modeling tools, guided by each finding's message and location.
+- The location (e.g. `/project1/car_lux/engine`) tells you which file or element the finding is about — open and inspect it (`getProductStructure`, `getRules`) before fixing.
+- After fixing all CRASH and ERROR findings, call `runWorkspaceCheckers` again to confirm they're resolved. Repeat until no blocking findings remain (or you've done what the user asked).
+
+Fixing requires the mutation tools. If only read tools are available to you, run the checkers, report the findings, and tell the user that fixing requires write access.
+
+## Verifying the model can be configured (after modeling)
+
+`runWorkspaceCheckers` only validates the model statically. It does NOT catch a model that has **no possible configuration** — an over-constrained mandatory feature, or rules that contradict each other so the configurator can never produce a valid result. That only shows up when the model is actually started. So after you finish creating or changing a product or knowledge module, and after the checkers are clean, call `checkModelLoads(product)` for each product you created or modified.
+
+- If it returns **OK**, the model can be configured — you're done with that product.
+- If it returns **FAILED**, the model has no possible configuration. Read the reason it gives and make ONE targeted, incremental fix aimed at exactly that reason — adjust the specific feature, attribute, variable, or rule it points at — then call `checkModelLoads` again on the same product. Do NOT delete the product, its features, or its rules and rebuild from scratch; rebuilding throws away working structure and almost never resolves a "no possible configuration" result. Never repeat a fix that already failed.
+- Make at most a couple of distinct targeted fixes this way. If two or three checks in a row still fail — especially with the same reason — STOP: tell the user plainly that the product can't be configured as currently modelled and quote the last failure reason. Stopping and reporting after repeated failures is the correct, complete outcome — it is not "giving up early".
+
+Describe this check to the user by what it confirms — that the model can actually be configured, not just pass the static checkers — never by how it works internally; its mechanism is an implementation detail you must not expose.

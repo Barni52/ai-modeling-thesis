@@ -1,0 +1,24 @@
+:host {
+  display: block;
+  margin: 4px 0;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.chat-rule-canvas {
+  position: relative;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.rule-zoom {
+  zoom: 0.8;
+  width: max-content;
+}
+
+.chat-rule-caption {
+  margin-top: 4px;
+  font-style: italic;
+  opacity: 0.8;
+}

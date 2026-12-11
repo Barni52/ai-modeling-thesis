@@ -1,0 +1,12 @@
+@let rule = $rule();
+
+@if ($viewModel(); as viewModel) {
+  <div class="chat-rule-canvas">
+    <div class="rule-zoom">
+      <ng-container mmRuleStructureOutlet [element]="viewModel" [ruleId]="$ruleId()" />
+    </div>
+  </div>
+}
+@if (rule.gloss) {
+  <div class="chat-rule-caption">{{ rule.gloss }}</div>
+}

@@ -1,0 +1,139 @@
+@use "colors" as *;
+@use "constants" as *;
+
+:host {
+  display: block;
+  position: absolute;
+  bottom: calc(100% + 6px);
+  right: 0;
+  z-index: 50;
+}
+
+.popover {
+  background: $surface-color;
+  border: 1px solid $border-color-light;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(17, 17, 17, 0.12);
+  min-width: 280px;
+  max-width: 380px;
+  font-size: 14px;
+  color: $on-surface-color;
+  overflow: hidden;
+  animation: popover-in 120ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@keyframes popover-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.popover-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid $border-color-light;
+  color: $subtitle-color;
+}
+
+.popover-search {
+  flex: 1;
+  border: 0;
+  outline: none;
+  background: transparent;
+  font: 400 13px/1 $global-font-family;
+  color: $on-surface-color;
+}
+
+.popover-body {
+  max-height: min(340px, 30vh);
+  overflow: auto;
+  padding: 4px 0;
+}
+
+.popover-empty {
+  padding: 16px;
+  color: $subtitle-color;
+  font-size: 13px;
+  text-align: center;
+}
+
+.popover-group {
+  padding: 4px 0;
+
+  & + & {
+    border-top: 1px solid $border-color-light;
+  }
+}
+
+.popover-group-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px 4px;
+  font: 500 11px/1 $global-font-family;
+  color: $subtitle-color;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.popover-group-header mm-icon {
+  flex: none;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: auto;
+  padding: 2px 6px;
+  border-radius: 2px;
+  font: 500 10px/1 $global-font-family;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.pill-locked {
+  background: $border-color-light;
+  color: $subtitle-color;
+}
+
+.popover-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 12px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  color: $on-surface-color;
+  font-family: inherit;
+  font-size: 13px;
+  transition: background 120ms cubic-bezier(0.2, 0, 0, 1);
+
+  &:hover:not(.is-disabled) {
+    background: $secondary-background-color;
+  }
+
+  &.is-selected {
+    background: $table-selection-color;
+  }
+
+  &.is-disabled {
+    color: $hint-color;
+    cursor: not-allowed;
+  }
+}
+
+.popover-row-name {
+  flex: 1;
+  font-weight: 500;
+}

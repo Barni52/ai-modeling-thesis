@@ -1,0 +1,264 @@
+@use "colors" as *;
+@use "constants" as *;
+
+.bubble {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2px 8px;
+  border-radius: 8px;
+  color: $badge-text-color-info;
+  background-color: $badge-background-color-info;
+  max-width: 80%;
+  width: fit-content;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+  border: 1px solid $badge-border-color-info;
+  min-height: 24px;
+
+  ::ng-deep {
+    p {
+      margin: 4px !important;
+      text-align: left;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      margin: 6px 0 4px;
+      line-height: 1.25;
+      font-weight: 600;
+      text-align: left;
+    }
+
+    h1 {
+      font-size: 1.3em;
+    }
+
+    h2 {
+      font-size: 1.2em;
+    }
+
+    h3 {
+      font-size: 1.1em;
+    }
+
+    h4,
+    h5,
+    h6 {
+      font-size: 1em;
+    }
+
+    ul,
+    ol {
+      margin: 4px 0;
+      padding-left: 20px;
+      text-align: left;
+    }
+
+    li {
+      margin: 2px 0;
+    }
+
+    li.task-list-item {
+      list-style: none;
+      margin-left: -16px;
+    }
+
+    a {
+      color: $secondary-color;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    code {
+      font-family: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
+      font-size: 0.85em;
+      background-color: $surface-color;
+      border: 1px solid $border-color;
+      padding: 1px 4px;
+      border-radius: 4px;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    pre {
+      max-width: 100%;
+      margin: 6px 0;
+      padding: 8px;
+      border-radius: 6px;
+      background-color: $surface-color;
+      border: 1px solid $border-color;
+      overflow-x: auto;
+      box-sizing: border-box;
+
+      code {
+        display: block;
+        padding: 0;
+        background: none;
+        border: none;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+    }
+
+    blockquote {
+      margin: 6px 0;
+      padding: 2px 0 2px 10px;
+      border-left: 3px solid $hint-color;
+      opacity: 0.85;
+    }
+
+    table {
+      display: block;
+      max-width: 100%;
+      margin: 6px 0;
+      border-collapse: collapse;
+      overflow-x: auto;
+      font-size: 0.9em;
+    }
+
+    th,
+    td {
+      padding: 2px 6px;
+      border: 1px solid $border-color;
+      text-align: left;
+    }
+
+    hr {
+      margin: 8px 0;
+      border: none;
+      border-top: 1px solid $border-color;
+    }
+  }
+}
+
+:host(.right) .bubble {
+  background-color: $badge-background-color-neutral;
+  color: #1f2328;
+  border: 1px solid $border-color-light;
+}
+
+:host(.right) .bubble.loading-activity {
+  background-color: transparent;
+  border: none;
+  padding: 2px 8px;
+  font-style: italic;
+  min-height: 24px;
+
+  ::ng-deep p {
+    margin: 4px !important;
+    text-align: left;
+    background: linear-gradient(
+      90deg,
+      rgba(156, 163, 175, 0.55) 0%,
+      rgba(17, 24, 39, 1) 50%,
+      rgba(156, 163, 175, 0.55) 100%
+    );
+    background-size: 200% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    animation: ai-shimmer 2.2s linear infinite;
+  }
+
+  ::ng-deep code {
+    background: none;
+    border: none;
+    padding: 0;
+  }
+}
+
+@keyframes ai-shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+.typing-indicator {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  background-color: $badge-background-color-neutral;
+  border-radius: 8px;
+  width: fit-content;
+  border: 1px solid $border-color-light;
+  min-height: 24px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  background-color: $hint-color;
+  border-radius: 50%;
+  animation: jump 1.5s infinite ease-in-out;
+}
+
+.dot:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes jump {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.bubble-files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 4px 0;
+}
+
+.bubble-file-chip {
+  display: inline-flex;
+  align-items: center;
+  background-color: $surface-color;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  padding: 2px 8px 2px 6px;
+  font-size: 12px;
+  max-width: 100%;
+}
+
+.bubble-file-icon {
+  flex: none;
+  margin-right: 4px;
+}
+
+.bubble-file-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 160px;
+}

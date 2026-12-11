@@ -1,0 +1,650 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 9660 >>
+stream
+0.11 0.20 0.35 rg 56.70 745.89 481.88 40.00 re f
+BT 1 1 1 rg /F2 17 Tf 1 0 0 1 70.70 763.89 Tm (KELVARA) Tj ET
+BT 0.72 0.80 0.92 rg /F1 17 Tf 1 0 0 1 160.86 763.89 Tm (SYSTEMS) Tj ET
+BT 0.82 0.87 0.95 rg /F1 7 Tf 1 0 0 1 304.35 765.89 Tm (Kelvara Systems B.V.  |  Havenweg 41  |  2627 AB Delft  |  Netherlands) Tj ET
+BT 0.11 0.20 0.35 rg /F2 10 Tf 1 0 0 1 56.70 719.89 Tm (THERMAL QUALIFICATION NOTE) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 443.44 719.89 Tm (Thermal Engineering, Delft) Tj ET
+BT 0.10 0.10 0.11 rg /F2 15.5 Tf 1 0 0 1 56.70 690.50 Tm (VANTIS 4600 Cooling Qualification) Tj ET
+BT 0.42 0.44 0.47 rg /F1 10.5 Tf 1 0 0 1 56.70 674.01 Tm (Thermal classes of the Aureus processor range and the cooling that each class carries) Tj ET
+0.955 0.962 0.972 rg 56.70 641.42 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 641.42 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 648.51 Tm (Document no.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 641.42 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 648.51 Tm (KS-TQ-4600-03) Tj ET
+0.955 0.962 0.972 rg 56.70 622.83 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 622.83 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 629.92 Tm (Revision) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 622.83 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 629.92 Tm (C) Tj ET
+0.955 0.962 0.972 rg 56.70 604.23 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 604.23 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 611.33 Tm (Released) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 604.23 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 611.33 Tm (2026-05-28) Tj ET
+0.955 0.962 0.972 rg 56.70 585.64 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 585.64 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 592.74 Tm (Platform) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 585.64 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 592.74 Tm (VANTIS 4600, all four chassis variants) Tj ET
+0.955 0.962 0.972 rg 56.70 567.05 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 567.05 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 574.15 Tm (Owner) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 567.05 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 574.15 Tm (Thermal Engineering) Tj ET
+0.955 0.962 0.972 rg 56.70 548.46 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 548.46 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 555.55 Tm (Supersedes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 548.46 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 555.55 Tm (KS-TQ-4600-03 Rev B \(2026-01-19\)) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 508.46 Tm (1   Purpose and scope) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 502.46 m 538.58 502.46 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 475.35 Tm (This note sets out how the cooling of a VANTIS 4600 follows from the fitted processor. It covers the rated thermal) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 462.24 Tm (load of each processor in the Aureus range, the thermal class that the load falls into, and the coolers, chassis, fan) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 449.13 Tm (counts, fan sizes and fan sets that each class carries. It applies to factory builds and to any field change of) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 436.02 Tm (processor or cooler.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 416.91 Tm (The rated thermal load and the thermal class are not ordered. They are properties of the fitted processor: the load) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 403.80 Tm (is the figure released by Thermal Engineering for that processor, the class is the band the load falls into, and both) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 390.69 Tm (are printed on the qualification label inside the side panel. Everything else in this note is ordered: the cooler, the) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 377.58 Tm (chassis, the number of chassis fans, the fan size and the fan set.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 340.58 Tm (2   Rated thermal load) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 334.58 m 538.58 334.58 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 307.47 Tm (Eight processors are released on the platform. The rated thermal load is the sustained figure measured at the) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 294.36 Tm (qualification conditions of Section 9 and is the only load figure used anywhere in the cooling design. It is not the) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 281.25 Tm (peak figure quoted in the marketing datasheet and the two should not be compared.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 264.25 Tm (Table 2-1   Aureus processor range and rated thermal load) Tj ET
+0.90 0.92 0.945 rg 56.70 238.92 95.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 238.92 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 245.94 Tm (Processor) Tj ET
+0.90 0.92 0.945 rg 152.68 238.92 99.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 152.68 238.92 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 157.18 245.94 Tm (Rated thermal load) Tj ET
+0.90 0.92 0.945 rg 252.65 238.92 81.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 252.65 238.92 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 257.15 245.94 Tm (Cores) Tj ET
+0.90 0.92 0.945 rg 334.63 238.92 203.95 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 334.63 238.92 203.95 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 339.13 245.94 Tm (Notes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 220.60 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 227.61 Tm (AR-4110) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 220.60 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 227.61 Tm (65 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 252.65 220.60 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 257.15 227.61 Tm (6) Tj ET
+0.72 0.74 0.77 RG 0.5 w 334.63 220.60 203.95 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 339.13 227.61 Tm (Entry build.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 202.28 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 209.29 Tm (AR-4120) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 202.28 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 209.29 Tm (95 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 252.65 202.28 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 257.15 209.29 Tm (8) Tj ET
+0.72 0.74 0.77 RG 0.5 w 334.63 202.28 203.95 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 183.95 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 190.96 Tm (AR-4130) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 183.95 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 190.96 Tm (105 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 252.65 183.95 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 257.15 190.96 Tm (10) Tj ET
+0.72 0.74 0.77 RG 0.5 w 334.63 183.95 203.95 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 165.63 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 172.64 Tm (AR-4150) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 165.63 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 172.64 Tm (125 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 252.65 165.63 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 257.15 172.64 Tm (12) Tj ET
+0.72 0.74 0.77 RG 0.5 w 334.63 165.63 203.95 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 147.30 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 154.32 Tm (AR-4160) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 147.30 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 154.32 Tm (150 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 252.65 147.30 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 257.15 154.32 Tm (16) Tj ET
+0.72 0.74 0.77 RG 0.5 w 334.63 147.30 203.95 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 128.98 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 135.99 Tm (AR-4170) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 128.98 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 135.99 Tm (185 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 252.65 128.98 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 257.15 135.99 Tm (20) Tj ET
+0.72 0.74 0.77 RG 0.5 w 334.63 128.98 203.95 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 110.66 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 117.67 Tm (AR-4180) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 110.66 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 117.67 Tm (205 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 252.65 110.66 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 257.15 117.67 Tm (24) Tj ET
+0.72 0.74 0.77 RG 0.5 w 334.63 110.66 203.95 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 339.13 117.67 Tm (Wide package, taller retention frame.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 92.33 95.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 99.34 Tm (AR-4190) Tj ET
+0.72 0.74 0.77 RG 0.5 w 152.68 92.33 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 157.18 99.34 Tm (250 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 252.65 92.33 81.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 257.15 99.34 Tm (32) Tj ET
+0.72 0.74 0.77 RG 0.5 w 334.63 92.33 203.95 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 339.13 99.34 Tm (Wide package, taller retention frame.) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Thermal qualification note  |  Internal, controlled document) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 258.67 40.00 Tm (KS-TQ-4600-03  Rev C) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 1 of 5) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 11124 >>
+stream
+BT 0.11 0.20 0.35 rg /F2 8 Tf 1 0 0 1 56.70 807.89 Tm (Kelvara Systems B.V.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 455.44 807.89 Tm (KS-TQ-4600-03  Rev C) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 801.89 m 538.58 801.89 l S
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 768.89 Tm (3   Thermal classes) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 762.89 m 538.58 762.89 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 735.78 Tm (The rated thermal load places the machine in one of four thermal classes. The bands are closed at both ends and) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 722.67 Tm (leave no gap: every released load figure falls in exactly one class.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 705.67 Tm (Table 3-1   Thermal class bands) Tj ET
+0.90 0.92 0.945 rg 56.70 680.35 83.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 680.35 83.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 687.36 Tm (Thermal class) Tj ET
+0.90 0.92 0.945 rg 140.68 680.35 149.96 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 140.68 680.35 149.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 145.18 687.36 Tm (Rated thermal load) Tj ET
+0.90 0.92 0.945 rg 290.64 680.35 247.94 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 290.64 680.35 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 295.14 687.36 Tm (Processors in this class) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 662.02 83.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 669.03 Tm (T1) Tj ET
+0.72 0.74 0.77 RG 0.5 w 140.68 662.02 149.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 145.18 669.03 Tm (Up to and including 95 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 290.64 662.02 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 295.14 669.03 Tm (AR-4110, AR-4120) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 643.70 83.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 650.71 Tm (T2) Tj ET
+0.72 0.74 0.77 RG 0.5 w 140.68 643.70 149.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 145.18 650.71 Tm (96 W to 125 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 290.64 643.70 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 295.14 650.71 Tm (AR-4130, AR-4150) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 625.37 83.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 632.39 Tm (T3) Tj ET
+0.72 0.74 0.77 RG 0.5 w 140.68 625.37 149.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 145.18 632.39 Tm (126 W to 185 W) Tj ET
+0.72 0.74 0.77 RG 0.5 w 290.64 625.37 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 295.14 632.39 Tm (AR-4160, AR-4170) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 607.05 83.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 614.06 Tm (T4) Tj ET
+0.72 0.74 0.77 RG 0.5 w 140.68 607.05 149.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 145.18 614.06 Tm (186 W and above) Tj ET
+0.72 0.74 0.77 RG 0.5 w 290.64 607.05 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 295.14 614.06 Tm (AR-4180, AR-4190) Tj ET
+0.955 0.962 0.972 rg 56.70 559.41 481.88 38.64 re f
+0.11 0.20 0.35 RG 2.2 w 56.70 559.41 m 56.70 598.05 l S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 69.70 583.13 Tm (The class is what the rest of this note is written against. Where a processor is added to the range, it takes the cooling) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 69.70 570.81 Tm (of the class its load falls into and this note is not reissued for it.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 519.41 Tm (4   Permitted coolers) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 513.41 m 538.58 513.41 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 486.30 Tm (Five coolers are released on the platform. Each thermal class permits a subset of them, listed in Table 4-2. A) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 473.19 Tm (cooler that is not permitted for the class of the fitted processor cannot be built, whichever chassis is ordered.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 456.19 Tm (Table 4-1   Cooler range) Tj ET
+0.90 0.92 0.945 rg 56.70 430.87 89.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 430.87 89.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 437.88 Tm (Cooler) Tj ET
+0.90 0.92 0.945 rg 146.68 430.87 139.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 146.68 430.87 139.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 151.18 437.88 Tm (Type) Tj ET
+0.90 0.92 0.945 rg 286.64 430.87 251.94 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 286.64 430.87 251.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 291.14 437.88 Tm (Fitting notes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 412.54 89.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 419.55 Tm (CX-4210) Tj ET
+0.72 0.74 0.77 RG 0.5 w 146.68 412.54 139.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 151.18 419.55 Tm (Stock Fan) Tj ET
+0.72 0.74 0.77 RG 0.5 w 286.64 412.54 251.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 291.14 419.55 Tm (Ships with the processor, 60 mm stack height.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 394.22 89.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 401.23 Tm (CX-4230) Tj ET
+0.72 0.74 0.77 RG 0.5 w 146.68 394.22 139.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 151.18 401.23 Tm (Low Profile) Tj ET
+0.72 0.74 0.77 RG 0.5 w 286.64 394.22 251.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 291.14 401.23 Tm (42 mm stack height.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 375.89 89.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 382.91 Tm (CX-4250) Tj ET
+0.72 0.74 0.77 RG 0.5 w 146.68 375.89 139.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 151.18 382.91 Tm (Tower Air) Tj ET
+0.72 0.74 0.77 RG 0.5 w 286.64 375.89 251.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 291.14 382.91 Tm (Single tower, 155 mm stack height.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 346.05 89.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 364.58 Tm (CX-4270) Tj ET
+0.72 0.74 0.77 RG 0.5 w 146.68 346.05 139.97 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 151.18 364.58 Tm (Dual Tower Air) Tj ET
+0.72 0.74 0.77 RG 0.5 w 286.64 346.05 251.94 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 291.14 364.58 Tm (168 mm stack height, does not clear the Compact chassis side) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 291.14 353.06 Tm (panel.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 327.72 89.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 334.73 Tm (CX-4290) Tj ET
+0.72 0.74 0.77 RG 0.5 w 146.68 327.72 139.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 151.18 334.73 Tm (Sealed Liquid 280) Tj ET
+0.72 0.74 0.77 RG 0.5 w 286.64 327.72 251.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 291.14 334.73 Tm (Needs the 280 mm radiator mount.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 307.72 Tm (Table 4-2   Permitted coolers by thermal class) Tj ET
+0.90 0.92 0.945 rg 56.70 282.40 120.47 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 282.40 120.47 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 289.41 Tm (Cooler) Tj ET
+0.90 0.92 0.945 rg 177.17 282.40 90.35 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 177.17 282.40 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 181.67 289.41 Tm (T1) Tj ET
+0.90 0.92 0.945 rg 267.52 282.40 90.35 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 267.52 282.40 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 272.02 289.41 Tm (T2) Tj ET
+0.90 0.92 0.945 rg 357.88 282.40 90.35 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 357.88 282.40 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 362.38 289.41 Tm (T3) Tj ET
+0.90 0.92 0.945 rg 448.23 282.40 90.35 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 448.23 282.40 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 452.73 289.41 Tm (T4) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 264.07 120.47 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 271.09 Tm (CX-4210 Stock Fan) Tj ET
+0.72 0.74 0.77 RG 0.5 w 177.17 264.07 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.67 271.09 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 267.52 264.07 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 272.02 271.09 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 357.88 264.07 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 362.38 271.09 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 448.23 264.07 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 452.73 271.09 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 245.75 120.47 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 252.76 Tm (CX-4230 Low Profile) Tj ET
+0.72 0.74 0.77 RG 0.5 w 177.17 245.75 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.67 252.76 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 267.52 245.75 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 272.02 252.76 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 357.88 245.75 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 362.38 252.76 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 448.23 245.75 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 452.73 252.76 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 227.43 120.47 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 234.44 Tm (CX-4250 Tower Air) Tj ET
+0.72 0.74 0.77 RG 0.5 w 177.17 227.43 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.67 234.44 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 267.52 227.43 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 272.02 234.44 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 357.88 227.43 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 362.38 234.44 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 448.23 227.43 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 452.73 234.44 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 209.10 120.47 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 216.11 Tm (CX-4270 Dual Tower Air) Tj ET
+0.72 0.74 0.77 RG 0.5 w 177.17 209.10 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.67 216.11 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 267.52 209.10 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 272.02 216.11 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 357.88 209.10 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 362.38 216.11 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 448.23 209.10 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 452.73 216.11 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 190.78 120.47 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 197.79 Tm (CX-4290 Sealed Liquid 280) Tj ET
+0.72 0.74 0.77 RG 0.5 w 177.17 190.78 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.67 197.79 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 267.52 190.78 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 272.02 197.79 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 357.88 190.78 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 362.38 197.79 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 448.23 190.78 90.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 452.73 197.79 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Thermal qualification note  |  Internal, controlled document) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 258.67 40.00 Tm (KS-TQ-4600-03  Rev C) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 2 of 5) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 10350 >>
+stream
+BT 0.11 0.20 0.35 rg /F2 8 Tf 1 0 0 1 56.70 807.89 Tm (Kelvara Systems B.V.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 455.44 807.89 Tm (KS-TQ-4600-03  Rev C) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 801.89 m 538.58 801.89 l S
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 768.89 Tm (5   Chassis and airflow) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 762.89 m 538.58 762.89 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 735.78 Tm (Four chassis variants are released. Each one has a fixed number of chassis fan mounts and its own accepted fan) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 722.67 Tm (sizes, and only two of them carry the 280 mm radiator mount.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 705.67 Tm (Table 5-1   Chassis range) Tj ET
+0.90 0.92 0.945 rg 56.70 680.35 103.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 680.35 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 687.36 Tm (Chassis) Tj ET
+0.90 0.92 0.945 rg 160.67 680.35 73.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 160.67 680.35 73.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 165.17 687.36 Tm (Fan mounts) Tj ET
+0.90 0.92 0.945 rg 234.66 680.35 91.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 234.66 680.35 91.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 239.16 687.36 Tm (280 mm mount) Tj ET
+0.90 0.92 0.945 rg 326.63 680.35 99.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 326.63 680.35 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 331.13 687.36 Tm (Accepted fan sizes) Tj ET
+0.90 0.92 0.945 rg 426.61 680.35 111.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 426.61 680.35 111.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 431.11 687.36 Tm (Notes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 650.50 103.97 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 669.03 Tm (CH-4810 Compact) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 650.50 73.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 669.03 Tm (4) Tj ET
+0.72 0.74 0.77 RG 0.5 w 234.66 650.50 91.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 239.16 669.03 Tm (No) Tj ET
+0.72 0.74 0.77 RG 0.5 w 326.63 650.50 99.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 331.13 669.03 Tm (92 mm, 120 mm) Tj ET
+0.72 0.74 0.77 RG 0.5 w 426.61 650.50 111.97 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 431.11 669.03 Tm (Side panel clears 155 mm) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 431.11 657.51 Tm (of cooler stack height.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 632.17 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 639.19 Tm (CH-4820 Standard) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 632.17 73.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 639.19 Tm (8) Tj ET
+0.72 0.74 0.77 RG 0.5 w 234.66 632.17 91.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 239.16 639.19 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 326.63 632.17 99.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 331.13 639.19 Tm (80, 92, 120, 140 mm) Tj ET
+0.72 0.74 0.77 RG 0.5 w 426.61 632.17 111.97 18.32 re S
+0.72 0.74 0.77 RG 0.5 w 56.70 602.33 103.97 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 620.86 Tm (CH-4830 Low Noise) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 602.33 73.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 620.86 Tm (3) Tj ET
+0.72 0.74 0.77 RG 0.5 w 234.66 602.33 91.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 239.16 620.86 Tm (No) Tj ET
+0.72 0.74 0.77 RG 0.5 w 326.63 602.33 99.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 331.13 620.86 Tm (80, 92, 120, 140 mm) Tj ET
+0.72 0.74 0.77 RG 0.5 w 426.61 602.33 111.97 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 431.11 620.86 Tm (Lined panels, 32 dB\(A\)) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 431.11 609.34 Tm (target at the desk.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 572.48 103.97 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 591.01 Tm (CH-4840 Extended) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 572.48 73.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 591.01 Tm (8) Tj ET
+0.72 0.74 0.77 RG 0.5 w 234.66 572.48 91.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 239.16 591.01 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 326.63 572.48 99.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 331.13 591.01 Tm (80, 92, 120, 140 mm) Tj ET
+0.72 0.74 0.77 RG 0.5 w 426.61 572.48 111.97 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 431.11 591.01 Tm (Deep body, second drive) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 431.11 579.49 Tm (cage.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 550.37 Tm (The number of chassis fans is ordered as a figure between 2 and 8. It cannot exceed the fan mount count of the) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 537.26 Tm (ordered chassis, and it cannot fall below the minimum for the thermal class given in Table 6-1. All chassis fans in a) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 524.15 Tm (machine are the same size.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 487.15 Tm (6   Minimum fan count) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 481.15 m 538.58 481.15 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 454.04 Tm (The minimum number of chassis fans follows from the thermal class and not from the cooler. A machine in class) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 440.93 Tm (T3 built with the sealed liquid cooler still carries four chassis fans, because the minimum is set by the heat that has) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 427.82 Tm (to leave the case rather than by the way it leaves the processor.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 410.82 Tm (Table 6-1   Minimum chassis fan count by thermal class) Tj ET
+0.90 0.92 0.945 rg 56.70 385.49 119.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 385.49 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 392.51 Tm (Thermal class) Tj ET
+0.90 0.92 0.945 rg 176.67 385.49 119.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 176.67 385.49 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 181.17 392.51 Tm (Minimum fans) Tj ET
+0.90 0.92 0.945 rg 296.64 385.49 241.94 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 296.64 385.49 241.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 301.14 392.51 Tm (Basis) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 367.17 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 374.18 Tm (T1) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 367.17 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 374.18 Tm (2) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 367.17 241.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 374.18 Tm (Front intake and rear exhaust.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 348.85 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 355.86 Tm (T2) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 348.85 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 355.86 Tm (3) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 348.85 241.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 355.86 Tm (Adds the second front intake.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 330.52 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 337.53 Tm (T3) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 330.52 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 337.53 Tm (4) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 330.52 241.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 337.53 Tm (Adds the top exhaust.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 312.20 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 319.21 Tm (T4) Tj ET
+0.72 0.74 0.77 RG 0.5 w 176.67 312.20 119.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 181.17 319.21 Tm (6) Tj ET
+0.72 0.74 0.77 RG 0.5 w 296.64 312.20 241.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 301.14 319.21 Tm (Adds the second top exhaust and the base intake.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 272.20 Tm (7   Fan sets and retention) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 266.20 m 538.58 266.20 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 239.09 Tm (Two fan sets are released. The Standard set FN-4410 is the general-purpose part. The High Static Pressure set) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 225.98 Tm (FN-4420 carries the thicker blade needed to push air through a lined panel or a radiator, and it is not produced in) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 212.87 Tm (the 80 mm size.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 195.87 Tm (Table 7-1   Fan sets) Tj ET
+0.90 0.92 0.945 rg 56.70 170.54 103.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 170.54 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 177.56 Tm (Fan set) Tj ET
+0.90 0.92 0.945 rg 160.67 170.54 129.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 160.67 170.54 129.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 165.17 177.56 Tm (Order code) Tj ET
+0.90 0.92 0.945 rg 290.64 170.54 247.94 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 290.64 170.54 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 295.14 177.56 Tm (Available sizes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 152.22 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 159.23 Tm (Standard) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 152.22 129.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 159.23 Tm (FN-4410) Tj ET
+0.72 0.74 0.77 RG 0.5 w 290.64 152.22 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 295.14 159.23 Tm (80 mm, 92 mm, 120 mm, 140 mm) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 133.90 103.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 140.91 Tm (High Static Pressure) Tj ET
+0.72 0.74 0.77 RG 0.5 w 160.67 133.90 129.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 165.17 140.91 Tm (FN-4420) Tj ET
+0.72 0.74 0.77 RG 0.5 w 290.64 133.90 247.94 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 295.14 140.91 Tm (92 mm, 120 mm, 140 mm) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 111.79 Tm (Class T4 machines are built with the High Static Pressure set. Classes T1 to T3 take either set.) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Thermal qualification note  |  Internal, controlled document) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 258.67 40.00 Tm (KS-TQ-4600-03  Rev C) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 3 of 5) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 8963 >>
+stream
+BT 0.11 0.20 0.35 rg /F2 8 Tf 1 0 0 1 56.70 807.89 Tm (Kelvara Systems B.V.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 455.44 807.89 Tm (KS-TQ-4600-03  Rev C) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 801.89 m 538.58 801.89 l S
+BT 0.10 0.10 0.11 rg /F2 10.5 Tf 1 0 0 1 56.70 765.89 Tm (7.1  Cooler retention bracket) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 740.78 Tm (The reinforced cooler retention bracket BK-4310 spreads the cooler load across the board stiffener. It is fitted to) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 727.67 Tm (every machine in class T3 and class T4, and it is not fitted below class T3, where the standard retention frame) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 714.56 Tm (carries the cooler on its own. The bracket is chosen by the class, not by the cooler: a class T3 machine with the) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 701.45 Tm (Tower Air cooler carries the bracket, and a class T2 machine with the sealed liquid cooler does not.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 664.45 Tm (8   Where two limits conflict) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 658.45 m 538.58 658.45 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 631.34 Tm (Two of the limits in this note are written against different things and can point in opposite directions. The minimum) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 618.23 Tm (fan count in Table 6-1 is set by the thermal class of the processor. The fan mount count in Table 5-1 is set by the) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 605.12 Tm (ordered chassis. For the Low Noise chassis, which has three mounts, the two cannot both be met from class T3) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 592.01 Tm (upwards, where the minimum is four fans.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 572.90 Tm (The thermal class minimum takes precedence. It is a safety limit and it is never reduced to fit a chassis. The) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 559.79 Tm (consequence is that the Low Noise chassis CH-4830 is not offered for machines in class T3 or class T4, and an) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 546.68 Tm (order that pairs them is refused rather than built with three fans.) Tj ET
+0.955 0.962 0.972 rg 56.70 502.04 481.88 38.64 re f
+0.11 0.20 0.35 RG 2.2 w 56.70 502.04 m 56.70 540.68 l S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 69.70 525.76 Tm (The same precedence applies to any limit added to this note later: a chassis, panel or acoustic limit is never allowed) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 69.70 513.44 Tm (to reduce a thermal class minimum. Where a new limit cannot be met, the combination is withdrawn.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 462.04 Tm (9   Consolidated restrictions) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 456.04 m 538.58 456.04 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 428.93 Tm (The list below is the full set of restrictions that the cooling design places on a VANTIS 4600 build.) Tj ET
+0.955 0.962 0.972 rg 56.70 404.34 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 404.34 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 411.43 Tm (T-01) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 404.34 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 411.43 Tm (The rated thermal load of a machine is the figure listed against its processor in Table 2-1.) Tj ET
+0.955 0.962 0.972 rg 56.70 385.75 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 385.75 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 392.84 Tm (T-02) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 385.75 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 392.84 Tm (The thermal class of a machine is the band its rated thermal load falls into, as set out in Table 3-1.) Tj ET
+0.955 0.962 0.972 rg 56.70 367.15 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 367.15 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 374.25 Tm (T-03) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 367.15 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 374.25 Tm (The cooler must be one of those permitted for the thermal class in Table 4-2.) Tj ET
+0.955 0.962 0.972 rg 56.70 348.56 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 348.56 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 355.66 Tm (T-04) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 348.56 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 355.66 Tm (The number of chassis fans is a figure between 2 and 8.) Tj ET
+0.955 0.962 0.972 rg 56.70 329.97 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 329.97 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 337.07 Tm (T-05) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 329.97 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 337.07 Tm (The number of chassis fans must be at least the minimum for the thermal class in Table 6-1.) Tj ET
+0.955 0.962 0.972 rg 56.70 311.38 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 311.38 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 318.47 Tm (T-06) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 311.38 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 318.47 Tm (The number of chassis fans must not exceed the fan mount count of the ordered chassis in Table 5-1.) Tj ET
+0.955 0.962 0.972 rg 56.70 280.99 63.98 30.38 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 280.99 63.98 30.38 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 299.88 Tm (T-07) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 280.99 417.90 30.38 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 299.88 Tm (In the Compact chassis CH-4810 the fan size is restricted to 92 mm and 120 mm. The other three) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 288.09 Tm (chassis accept all four sizes.) Tj ET
+0.955 0.962 0.972 rg 56.70 250.61 63.98 30.38 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 250.61 63.98 30.38 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 269.50 Tm (T-08) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 250.61 417.90 30.38 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 269.50 Tm (The High Static Pressure fan set FN-4420 is not produced in the 80 mm size and cannot be ordered with) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 257.71 Tm (it.) Tj ET
+0.955 0.962 0.972 rg 56.70 232.02 63.98 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 232.02 63.98 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 239.11 Tm (T-09) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 232.02 417.90 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 239.11 Tm (Machines in class T4 are built with the High Static Pressure fan set FN-4420.) Tj ET
+0.955 0.962 0.972 rg 56.70 201.63 63.98 30.38 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 201.63 63.98 30.38 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 220.52 Tm (T-10) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 201.63 417.90 30.38 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 220.52 Tm (Machines in class T3 and class T4 are built with the reinforced cooler retention bracket BK-4310.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 208.73 Tm (Machines in class T1 and class T2 are built without it.) Tj ET
+0.955 0.962 0.972 rg 56.70 171.25 63.98 30.38 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 171.25 63.98 30.38 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 190.14 Tm (T-11) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 171.25 417.90 30.38 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 190.14 Tm (The sealed liquid cooler CX-4290 requires a chassis with the 280 mm radiator mount, which is CH-4820) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 178.35 Tm (or CH-4840.) Tj ET
+0.955 0.962 0.972 rg 56.70 140.87 63.98 30.38 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 140.87 63.98 30.38 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 159.75 Tm (T-12) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 140.87 417.90 30.38 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 159.75 Tm (The dual tower cooler CX-4270 does not clear the Compact chassis CH-4810 and cannot be ordered) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 147.96 Tm (with it.) Tj ET
+0.955 0.962 0.972 rg 56.70 110.48 63.98 30.38 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 110.48 63.98 30.38 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 129.37 Tm (T-13) Tj ET
+0.72 0.74 0.77 RG 0.5 w 120.68 110.48 417.90 30.38 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 129.37 Tm (The Low Noise chassis CH-4830 is not offered for machines in class T3 or class T4, in accordance with) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 125.18 117.58 Tm (the precedence stated in Section 8.) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Thermal qualification note  |  Internal, controlled document) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 258.67 40.00 Tm (KS-TQ-4600-03  Rev C) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 4 of 5) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 13 0 R /F2 14 0 R /F3 15 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 3554 >>
+stream
+BT 0.11 0.20 0.35 rg /F2 8 Tf 1 0 0 1 56.70 807.89 Tm (Kelvara Systems B.V.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 455.44 807.89 Tm (KS-TQ-4600-03  Rev C) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 801.89 m 538.58 801.89 l S
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 768.89 Tm (10   Qualification conditions) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 762.89 m 538.58 762.89 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 735.78 Tm (Rated thermal loads and fan counts in this note hold at an inlet air temperature of 25 ∞C at sea level, with the) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 722.67 Tm (machine standing on a hard surface with 50 mm of clearance behind it and the side panels closed. Sites above) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 709.56 Tm (2000 m, inlet temperatures above 30 ∞C and rack installations behind a closed door are outside these conditions) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 696.45 Tm (and are handled as a project by Thermal Engineering.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 679.45 Tm (Table 10-1   Revision history) Tj ET
+0.90 0.92 0.945 rg 56.70 654.13 45.99 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 654.13 45.99 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 661.14 Tm (Rev) Tj ET
+0.90 0.92 0.945 rg 102.69 654.13 75.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 102.69 654.13 75.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 107.19 661.14 Tm (Date) Tj ET
+0.90 0.92 0.945 rg 178.67 654.13 359.91 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 178.67 654.13 359.91 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 183.17 661.14 Tm (Change) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 635.80 45.99 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 642.81 Tm (A) Tj ET
+0.72 0.74 0.77 RG 0.5 w 102.69 635.80 75.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 107.19 642.81 Tm (2025-10-02) Tj ET
+0.72 0.74 0.77 RG 0.5 w 178.67 635.80 359.91 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 183.17 642.81 Tm (First issue, six processors, three chassis, classes T1 to T3.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 617.48 45.99 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 624.49 Tm (B) Tj ET
+0.72 0.74 0.77 RG 0.5 w 102.69 617.48 75.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 107.19 624.49 Tm (2026-01-19) Tj ET
+0.72 0.74 0.77 RG 0.5 w 178.67 617.48 359.91 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 183.17 624.49 Tm (AR-4180 added, class T4 introduced, CH-4840 added.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 587.63 45.99 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 606.17 Tm (C) Tj ET
+0.72 0.74 0.77 RG 0.5 w 102.69 587.63 75.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 107.19 606.17 Tm (2026-05-28) Tj ET
+0.72 0.74 0.77 RG 0.5 w 178.67 587.63 359.91 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 183.17 606.17 Tm (AR-4190 added. Fan mount count of CH-4830 corrected from four to three, and the) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 183.17 594.64 Tm (precedence of Section 8 stated. High Static Pressure set withdrawn in 80 mm.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8.8 Tf 1 0 0 1 56.70 566.49 Tm (Queries on this note: thermal.engineering@kelvara-systems.example) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Thermal qualification note  |  Internal, controlled document) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 258.67 40.00 Tm (KS-TQ-4600-03  Rev C) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 5 of 5) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+15 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 16
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000146 00000 n 
+0000000301 00000 n 
+0000010013 00000 n 
+0000010168 00000 n 
+0000021345 00000 n 
+0000021500 00000 n 
+0000031903 00000 n 
+0000032059 00000 n 
+0000041075 00000 n 
+0000041232 00000 n 
+0000044839 00000 n 
+0000044937 00000 n 
+0000045040 00000 n 
+trailer
+<< /Size 16 /Root 1 0 R >>
+startxref
+45146
+%%EOF

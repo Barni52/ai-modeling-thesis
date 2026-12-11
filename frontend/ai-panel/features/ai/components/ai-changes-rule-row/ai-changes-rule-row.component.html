@@ -1,0 +1,24 @@
+@let rule = $rule();
+
+@if ($showBeforeAfter()) {
+  <div class="rule-graphs">
+    @if (rule.renderedBefore; as renderedBefore) {
+      <div class="graph-label">{{ "AI.CHANGES.BEFORE" | libTranslate }}</div>
+      <mm-chat-rule [$rule]="renderedBefore" />
+    }
+    @if (rule.rendered; as rendered) {
+      <div class="graph-label">{{ "AI.CHANGES.AFTER" | libTranslate }}</div>
+      <mm-chat-rule [$rule]="rendered" />
+    }
+  </div>
+} @else if (rule.rendered; as rendered) {
+  <div class="rule-graphs">
+    <mm-chat-rule [$rule]="rendered" />
+  </div>
+} @else if (rule.renderedBefore; as renderedBefore) {
+  <div class="rule-graphs">
+    <mm-chat-rule [$rule]="renderedBefore" />
+  </div>
+} @else {
+  <span class="gloss">{{ rule.gloss }}</span>
+}

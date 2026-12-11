@@ -1,0 +1,20 @@
+<div class="section-header">
+  <mm-checkbox
+    [$selected]="$showUnchanged()"
+    [$option]="'showUnchanged'"
+    [$displayName]="showUnchangedLabel"
+    (selectionChanged)="onShowUnchangedToggled($event)"
+  />
+</div>
+
+@for (row of $visibleRows(); track row.id) {
+  <div class="structure-row" [class]="row.status" [style.padding-left.px]="8 + row.depth * 18">
+    <mm-icon [$iconKey]="kindIcons[row.kind]" [$iconSize]="'small'" />
+    <span class="row-name">{{ row.name }}</span>
+    @for (prop of row.changedProps; track prop.property) {
+      <span class="prop-chip">{{ propLabel(prop.property, prop.before, prop.after) }}</span>
+    }
+  </div>
+} @empty {
+  <div class="section-empty">{{ "AI.CHANGES.NO_CHANGES" | libTranslate }}</div>
+}

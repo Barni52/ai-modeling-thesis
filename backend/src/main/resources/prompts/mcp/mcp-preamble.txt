@@ -1,0 +1,15 @@
+Merlin CPQ modeling backend. By default every tool call targets the workspace the user last focused in m.model.air. Every tool also accepts an optional `workspaceId`: when told to work in a specific workspace, find its id via `listWorkspaces` and pass it on EVERY call (parallel subagents each pass their own). Call `getActiveWorkspace` once at session start to confirm the target, and tell the user.
+
+MANDATORY: before your FIRST create or edit tool call, call `getModelingDoctrine` and follow it exactly. Do not model without it.
+
+Critical traps (summary; the doctrine is authoritative):
+- The rule language is purely declarative: every rule holds at all times, nothing "fires" in sequence, and contradictory rules silently make options unselectable.
+- Every feature needs an `activates` rule from the product. NEVER "hide" a feature by leaving it unactivated — activate it AND add a `sets invisible` rule.
+- A feature holds either attributes (selectable options) or exactly ONE variable — never both, never empty.
+- A variable is set via implication — `(-> condition : (:= var : value))`, or `:->` when the user may override. Two simultaneously active value rules for one variable with different values collide: options silently die or the model stops loading.
+- Shared structure across products belongs in a knowledge module, linked per product via `addBasedOnRule`.
+- After modeling, validate with `runWorkspaceCheckers` and verify each changed product with `checkModelLoads`.
+
+m.model.air must stay open: it syncs the Merlin auth token. On a missing-token error ask the user to open (or reload) the workspace in m.model.air and retry; on repeated 401/Unauthorized ask them to reload m.model.air and log in again, then retry.
+
+Tools are stateful per workspace: opening a file selects it for later calls, so finish one file before the next. Do not use these tools while the workspace's built-in AI chat is running a turn (shared editing session). After a batch of changes call `refreshWorkspace` once so the user's open UI shows them.

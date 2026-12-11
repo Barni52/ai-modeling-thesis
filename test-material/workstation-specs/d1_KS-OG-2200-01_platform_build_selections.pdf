@@ -1,0 +1,465 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 9336 >>
+stream
+0.11 0.20 0.35 rg 56.70 745.89 481.88 40.00 re f
+BT 1 1 1 rg /F2 17 Tf 1 0 0 1 70.70 763.89 Tm (KELVARA) Tj ET
+BT 0.72 0.80 0.92 rg /F1 17 Tf 1 0 0 1 160.86 763.89 Tm (SYSTEMS) Tj ET
+BT 0.82 0.87 0.95 rg /F1 7 Tf 1 0 0 1 304.35 765.89 Tm (Kelvara Systems B.V.  |  Havenweg 41  |  2627 AB Delft  |  Netherlands) Tj ET
+BT 0.11 0.20 0.35 rg /F2 10 Tf 1 0 0 1 56.70 719.89 Tm (ORDERING GUIDE) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 489.66 719.89 Tm (Section 1 of 3) Tj ET
+BT 0.10 0.10 0.11 rg /F2 16 Tf 1 0 0 1 56.70 689.81 Tm (VANTIS 2200 Desk Workstation) Tj ET
+BT 0.42 0.44 0.47 rg /F1 10.5 Tf 1 0 0 1 56.70 673.32 Tm (Platform build selections and the combinations that can be ordered) Tj ET
+0.955 0.962 0.972 rg 56.70 640.73 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 640.73 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 647.82 Tm (Document no.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 640.73 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 647.82 Tm (KS-OG-2200-01) Tj ET
+0.955 0.962 0.972 rg 56.70 622.14 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 622.14 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 629.23 Tm (Revision) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 622.14 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 629.23 Tm (B) Tj ET
+0.955 0.962 0.972 rg 56.70 603.54 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 603.54 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 610.64 Tm (Issue date) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 603.54 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 610.64 Tm (2026-06-30) Tj ET
+0.955 0.962 0.972 rg 56.70 584.95 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 584.95 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 592.05 Tm (Applies to) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 584.95 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 592.05 Tm (VANTIS 2200 orders placed from 2026-07-01) Tj ET
+0.955 0.962 0.972 rg 56.70 566.36 117.97 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 566.36 117.97 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 573.46 Tm (Issued by) Tj ET
+0.72 0.74 0.77 RG 0.5 w 174.67 566.36 363.91 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 179.17 573.46 Tm (Product Marketing, Delft) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 526.36 Tm (1   Platform) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 520.36 m 538.58 520.36 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 493.25 Tm (The VANTIS 2200 is a single desk workstation platform built in three chassis sizes on a common board family.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 480.14 Tm (Every machine is built to order from the six lines in Table 1-1, plus at most one rear accessory bracket. There is no) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 467.03 Tm (default build: an order states one value for each of the six lines.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 450.03 Tm (Table 1-1   Build selections) Tj ET
+0.90 0.92 0.945 rg 56.70 424.71 53.99 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 424.71 53.99 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 431.72 Tm (Ref.) Tj ET
+0.90 0.92 0.945 rg 110.69 424.71 121.97 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 110.69 424.71 121.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 115.19 431.72 Tm (Selection) Tj ET
+0.90 0.92 0.945 rg 232.66 424.71 305.92 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 232.66 424.71 305.92 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 237.16 431.72 Tm (Values) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 406.38 53.99 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 413.39 Tm (1) Tj ET
+0.72 0.74 0.77 RG 0.5 w 110.69 406.38 121.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 115.19 413.39 Tm (Chassis Size) Tj ET
+0.72 0.74 0.77 RG 0.5 w 232.66 406.38 305.92 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 237.16 413.39 Tm (Mini \(CH-2110\), Midi \(CH-2130\), Full \(CH-2150\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 388.06 53.99 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 395.07 Tm (2) Tj ET
+0.72 0.74 0.77 RG 0.5 w 110.69 388.06 121.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 115.19 395.07 Tm (Board Tier) Tj ET
+0.72 0.74 0.77 RG 0.5 w 232.66 388.06 305.92 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 237.16 395.07 Tm (Essential \(BD-2210\), Professional \(BD-2230\), Elite \(BD-2250\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 358.21 53.99 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 376.75 Tm (3) Tj ET
+0.72 0.74 0.77 RG 0.5 w 110.69 358.21 121.97 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 115.19 376.75 Tm (Processor) Tj ET
+0.72 0.74 0.77 RG 0.5 w 232.66 358.21 305.92 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 237.16 376.75 Tm (Corvin 3 \(CP-2310\), Corvin 5 \(CP-2330\), Corvin 7 \(CP-2350\), Corvin 9) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 237.16 365.22 Tm (\(CP-2370\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 339.89 53.99 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 346.90 Tm (4) Tj ET
+0.72 0.74 0.77 RG 0.5 w 110.69 339.89 121.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 115.19 346.90 Tm (Cooler) Tj ET
+0.72 0.74 0.77 RG 0.5 w 232.66 339.89 305.92 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 237.16 346.90 Tm (Stock Fan \(CL-2410\), Tower Air \(CL-2430\), Sealed Liquid 240 \(CL-2450\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 321.56 53.99 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 328.57 Tm (5) Tj ET
+0.72 0.74 0.77 RG 0.5 w 110.69 321.56 121.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 115.19 328.57 Tm (Panel Finish) Tj ET
+0.72 0.74 0.77 RG 0.5 w 232.66 321.56 305.92 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 237.16 328.57 Tm (Graphite \(PF-2510\), Pearl \(PF-2530\), Deep Blue \(PF-2550\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 303.24 53.99 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 310.25 Tm (6) Tj ET
+0.72 0.74 0.77 RG 0.5 w 110.69 303.24 121.97 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 115.19 310.25 Tm (Warranty Tier) Tj ET
+0.72 0.74 0.77 RG 0.5 w 232.66 303.24 305.92 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 237.16 310.25 Tm (12 Months \(SV-2610\), 36 Months \(SV-2630\), 60 Months \(SV-2650\)) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 281.13 Tm (The tables in Sections 2 to 5 give every combination that can be ordered. A combination marked with a dash) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 268.02 Tm (cannot be built and is refused at order entry.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 231.02 Tm (2   Chassis size and board tier) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 225.02 m 538.58 225.02 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 197.91 Tm (The Elite board carries the wide power stage and the additional slot row, and fits only the Full chassis. The) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 184.80 Tm (Essential board is built for the two smaller chassis and is not offered in the Full chassis, where the Professional) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 171.69 Tm (board is the entry choice.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 154.69 Tm (Table 2-1   Board tier against chassis size) Tj ET
+0.90 0.92 0.945 rg 56.70 129.36 159.30 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 129.36 159.30 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 136.38 Tm (Board tier) Tj ET
+0.90 0.92 0.945 rg 216.00 129.36 107.53 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 216.00 129.36 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 220.50 136.38 Tm (Mini) Tj ET
+0.90 0.92 0.945 rg 323.53 129.36 107.53 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 323.53 129.36 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 328.03 136.38 Tm (Midi) Tj ET
+0.90 0.92 0.945 rg 431.05 129.36 107.53 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 431.05 129.36 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 435.55 136.38 Tm (Full) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 111.04 159.30 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 118.05 Tm (Essential \(BD-2210\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 216.00 111.04 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 220.50 118.05 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 323.53 111.04 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 328.03 118.05 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 431.05 111.04 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 435.55 118.05 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 92.72 159.30 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 99.73 Tm (Professional \(BD-2230\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 216.00 92.72 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 220.50 99.73 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 323.53 92.72 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 328.03 99.73 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 431.05 92.72 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 435.55 99.73 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Ordering guide  |  Prices and codes subject to change without notice) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 258.25 40.00 Tm (KS-OG-2200-01  Rev B) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 1 of 3) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 12265 >>
+stream
+BT 0.11 0.20 0.35 rg /F2 8 Tf 1 0 0 1 56.70 807.89 Tm (Kelvara Systems B.V.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 454.55 807.89 Tm (KS-OG-2200-01  Rev B) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 801.89 m 538.58 801.89 l S
+0.90 0.92 0.945 rg 56.70 765.57 159.30 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 765.57 159.30 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 772.58 Tm (Board tier) Tj ET
+0.90 0.92 0.945 rg 216.00 765.57 107.53 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 216.00 765.57 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 220.50 772.58 Tm (Mini) Tj ET
+0.90 0.92 0.945 rg 323.53 765.57 107.53 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 323.53 765.57 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 328.03 772.58 Tm (Midi) Tj ET
+0.90 0.92 0.945 rg 431.05 765.57 107.53 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 431.05 765.57 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 435.55 772.58 Tm (Full) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 747.24 159.30 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 754.25 Tm (Elite \(BD-2250\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 216.00 747.24 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 220.50 754.25 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 323.53 747.24 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 328.03 754.25 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 431.05 747.24 107.53 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 435.55 754.25 Tm (Yes) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 707.24 Tm (3   Processor and board tier) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 701.24 m 538.58 701.24 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 674.13 Tm (The processor is fitted at the factory and is not a field upgrade. The Corvin 7 needs the heavier power stage of the) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 661.02 Tm (Professional board or better; the Corvin 9 is offered on the Elite board only.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 644.02 Tm (Table 3-1   Processor against board tier) Tj ET
+0.90 0.92 0.945 rg 56.70 618.70 147.35 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 618.70 147.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 625.71 Tm (Processor) Tj ET
+0.90 0.92 0.945 rg 204.05 618.70 111.51 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 204.05 618.70 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 208.55 625.71 Tm (Essential) Tj ET
+0.90 0.92 0.945 rg 315.56 618.70 111.51 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 315.56 618.70 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 320.06 625.71 Tm (Professional) Tj ET
+0.90 0.92 0.945 rg 427.07 618.70 111.51 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 427.07 618.70 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 431.57 625.71 Tm (Elite) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 600.37 147.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 607.39 Tm (Corvin 3 \(CP-2310\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 204.05 600.37 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 208.55 607.39 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 315.56 600.37 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 320.06 607.39 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 427.07 600.37 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 431.57 607.39 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 582.05 147.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 589.06 Tm (Corvin 5 \(CP-2330\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 204.05 582.05 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 208.55 589.06 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 315.56 582.05 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 320.06 589.06 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 427.07 582.05 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 431.57 589.06 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 563.73 147.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 570.74 Tm (Corvin 7 \(CP-2350\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 204.05 563.73 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 208.55 570.74 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 315.56 563.73 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 320.06 570.74 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 427.07 563.73 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 431.57 570.74 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 545.40 147.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 552.41 Tm (Corvin 9 \(CP-2370\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 204.05 545.40 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 208.55 552.41 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 315.56 545.40 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 320.06 552.41 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 427.07 545.40 111.51 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 431.57 552.41 Tm (Yes) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 505.40 Tm (4   Cooling) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 499.40 m 538.58 499.40 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 472.29 Tm (The Sealed Liquid 240 cooler needs the 240 mm radiator mount, which the Mini chassis does not have. The) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 459.18 Tm (Corvin 9 is released with the sealed liquid cooler only, and the Corvin 7 is not released with the stock fan.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 442.18 Tm (Table 4-1   Cooler against chassis size) Tj ET
+0.90 0.92 0.945 rg 56.70 416.86 173.40 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 416.86 173.40 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 423.87 Tm (Cooler) Tj ET
+0.90 0.92 0.945 rg 230.10 416.86 102.83 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 230.10 416.86 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 234.60 423.87 Tm (Mini) Tj ET
+0.90 0.92 0.945 rg 332.92 416.86 102.83 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 332.92 416.86 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 337.42 423.87 Tm (Midi) Tj ET
+0.90 0.92 0.945 rg 435.75 416.86 102.83 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 435.75 416.86 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 440.25 423.87 Tm (Full) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 398.53 173.40 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 405.55 Tm (Stock Fan \(CL-2410\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 230.10 398.53 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 234.60 405.55 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 332.92 398.53 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 337.42 405.55 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 435.75 398.53 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 440.25 405.55 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 380.21 173.40 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 387.22 Tm (Tower Air \(CL-2430\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 230.10 380.21 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 234.60 387.22 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 332.92 380.21 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 337.42 387.22 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 435.75 380.21 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 440.25 387.22 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 361.89 173.40 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 368.90 Tm (Sealed Liquid 240 \(CL-2450\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 230.10 361.89 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 234.60 368.90 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 332.92 361.89 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 337.42 368.90 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 435.75 361.89 102.83 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 440.25 368.90 Tm (Yes) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 341.89 Tm (Table 4-2   Cooler against processor) Tj ET
+0.90 0.92 0.945 rg 56.70 316.56 147.35 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 316.56 147.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 323.57 Tm (Cooler) Tj ET
+0.90 0.92 0.945 rg 204.05 316.56 83.63 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 204.05 316.56 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 208.55 323.57 Tm (Corvin 3) Tj ET
+0.90 0.92 0.945 rg 287.68 316.56 83.63 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 287.68 316.56 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 292.18 323.57 Tm (Corvin 5) Tj ET
+0.90 0.92 0.945 rg 371.32 316.56 83.63 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 371.32 316.56 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 375.82 323.57 Tm (Corvin 7) Tj ET
+0.90 0.92 0.945 rg 454.95 316.56 83.63 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 454.95 316.56 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 459.45 323.57 Tm (Corvin 9) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 298.24 147.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 305.25 Tm (Stock Fan \(CL-2410\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 204.05 298.24 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 208.55 305.25 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 287.68 298.24 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 292.18 305.25 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 371.32 298.24 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 375.82 305.25 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 454.95 298.24 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 459.45 305.25 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 279.91 147.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 286.93 Tm (Tower Air \(CL-2430\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 204.05 279.91 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 208.55 286.93 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 287.68 279.91 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 292.18 286.93 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 371.32 279.91 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 375.82 286.93 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 454.95 279.91 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 459.45 286.93 Tm (-) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 261.59 147.35 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 268.60 Tm (Sealed Liquid 240 \(CL-2450\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 204.05 261.59 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 208.55 268.60 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 287.68 261.59 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 292.18 268.60 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 371.32 261.59 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 375.82 268.60 Tm (Yes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 454.95 261.59 83.63 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 459.45 268.60 Tm (Yes) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 221.59 Tm (5   Finish and cover) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 215.59 m 538.58 215.59 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 188.48 Tm (The Deep Blue panel set is pressed for the two larger chassis only and cannot be ordered on the Mini chassis.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 175.37 Tm (Graphite and Pearl are available on all three chassis sizes.) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 156.26 Tm (Cover of 60 months is offered from the Corvin 5 upwards. Machines built with the Corvin 3 take 12 or 36 months.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 139.26 Tm (Table 5-1   Finish and cover restrictions) Tj ET
+0.90 0.92 0.945 rg 56.70 113.94 169.96 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 113.94 169.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 120.95 Tm (Selection) Tj ET
+0.90 0.92 0.945 rg 226.66 113.94 311.92 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 226.66 113.94 311.92 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 231.16 120.95 Tm (Restriction) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 95.61 169.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 102.62 Tm (Deep Blue \(PF-2550\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 226.66 95.61 311.92 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 231.16 102.62 Tm (Not available with the Mini chassis.) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Ordering guide  |  Prices and codes subject to change without notice) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 258.25 40.00 Tm (KS-OG-2200-01  Rev B) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 2 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 7508 >>
+stream
+BT 0.11 0.20 0.35 rg /F2 8 Tf 1 0 0 1 56.70 807.89 Tm (Kelvara Systems B.V.) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8 Tf 1 0 0 1 454.55 807.89 Tm (KS-OG-2200-01  Rev B) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 801.89 m 538.58 801.89 l S
+0.90 0.92 0.945 rg 56.70 765.57 169.96 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 765.57 169.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 772.58 Tm (Selection) Tj ET
+0.90 0.92 0.945 rg 226.66 765.57 311.92 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 226.66 765.57 311.92 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 231.16 772.58 Tm (Restriction) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 747.24 169.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 754.25 Tm (60 Months \(SV-2650\)) Tj ET
+0.72 0.74 0.77 RG 0.5 w 226.66 747.24 311.92 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 231.16 754.25 Tm (Not available with the Corvin 3 processor.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 707.24 Tm (6   Rear accessory slot) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 701.24 m 538.58 701.24 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 674.13 Tm (Every VANTIS 2200 chassis has one rear accessory slot behind the port cluster. One bracket from Table 6-1 can) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 661.02 Tm (be fitted in it, and the slot cannot be shared: an order carries at most one of the four brackets. An order that omits) Tj ET
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 647.91 Tm (all four is built with the blanking plate that comes with the chassis.) Tj ET
+BT 0.42 0.44 0.47 rg /F3 8 Tf 1 0 0 1 56.70 630.91 Tm (Table 6-1   Rear accessory brackets) Tj ET
+0.90 0.92 0.945 rg 56.70 605.59 91.98 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 605.59 91.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 61.20 612.60 Tm (Code) Tj ET
+0.90 0.92 0.945 rg 148.68 605.59 169.96 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 148.68 605.59 169.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 153.18 612.60 Tm (Bracket) Tj ET
+0.90 0.92 0.945 rg 318.63 605.59 219.95 18.32 re f
+0.72 0.74 0.77 RG 0.5 w 318.63 605.59 219.95 18.32 re S
+BT 0.10 0.10 0.11 rg /F2 8.6 Tf 1 0 0 1 323.13 612.60 Tm (Notes) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 575.74 91.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 594.28 Tm (AC-2710) Tj ET
+0.72 0.74 0.77 RG 0.5 w 148.68 575.74 169.96 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 153.18 594.28 Tm (Media Card Reader) Tj ET
+0.72 0.74 0.77 RG 0.5 w 318.63 575.74 219.95 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 323.13 594.28 Tm (Reads the two card formats listed in Section 3 of the) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 323.13 582.75 Tm (accessory guide.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 557.42 91.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 564.43 Tm (AC-2730) Tj ET
+0.72 0.74 0.77 RG 0.5 w 148.68 557.42 169.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 153.18 564.43 Tm (Serial Port Bracket) Tj ET
+0.72 0.74 0.77 RG 0.5 w 318.63 557.42 219.95 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 323.13 564.43 Tm (One nine-pin port on a bracket-mounted header cable.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 539.09 91.98 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 546.10 Tm (AC-2750) Tj ET
+0.72 0.74 0.77 RG 0.5 w 148.68 539.09 169.96 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 153.18 546.10 Tm (Second Network Port) Tj ET
+0.72 0.74 0.77 RG 0.5 w 318.63 539.09 219.95 18.32 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 323.13 546.10 Tm (Copper, shares the on-board controller.) Tj ET
+0.72 0.74 0.77 RG 0.5 w 56.70 509.24 91.98 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 61.20 527.78 Tm (AC-2770) Tj ET
+0.72 0.74 0.77 RG 0.5 w 148.68 509.24 169.96 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 153.18 527.78 Tm (Fibre Bulkhead) Tj ET
+0.72 0.74 0.77 RG 0.5 w 318.63 509.24 219.95 29.85 re S
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 323.13 527.78 Tm (Requires the Elite board, which carries the optical) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.6 Tf 1 0 0 1 323.13 516.26 Tm (header.) Tj ET
+0.955 0.962 0.972 rg 56.70 461.60 481.88 38.64 re f
+0.11 0.20 0.35 RG 2.2 w 56.70 461.60 m 56.70 500.24 l S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 69.70 485.32 Tm (The rear accessory slot is not a card slot. Expansion cards are ordered against the slot rows of the board and are) Tj ET
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 69.70 473.00 Tm (covered in Section 2 of this guide.) Tj ET
+BT 0.11 0.20 0.35 rg /F2 13 Tf 1 0 0 1 56.70 421.60 Tm (7   Worked order) Tj ET
+0.11 0.20 0.35 RG 0.8 w 56.70 415.60 m 538.58 415.60 l S
+BT 0.10 0.10 0.11 rg /F1 9.5 Tf 1 0 0 1 56.70 388.49 Tm (A machine for the design office, quoted in June 2026:) Tj ET
+0.955 0.962 0.972 rg 56.70 363.90 126.81 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 363.90 126.81 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 371.00 Tm (Chassis Size) Tj ET
+0.72 0.74 0.77 RG 0.5 w 183.51 363.90 355.07 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 188.01 371.00 Tm (Full \(CH-2150\)) Tj ET
+0.955 0.962 0.972 rg 56.70 345.31 126.81 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 345.31 126.81 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 352.41 Tm (Board Tier) Tj ET
+0.72 0.74 0.77 RG 0.5 w 183.51 345.31 355.07 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 188.01 352.41 Tm (Elite \(BD-2250\)) Tj ET
+0.955 0.962 0.972 rg 56.70 326.72 126.81 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 326.72 126.81 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 333.81 Tm (Processor) Tj ET
+0.72 0.74 0.77 RG 0.5 w 183.51 326.72 355.07 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 188.01 333.81 Tm (Corvin 9 \(CP-2370\)) Tj ET
+0.955 0.962 0.972 rg 56.70 308.13 126.81 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 308.13 126.81 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 315.22 Tm (Cooler) Tj ET
+0.72 0.74 0.77 RG 0.5 w 183.51 308.13 355.07 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 188.01 315.22 Tm (Sealed Liquid 240 \(CL-2450\)) Tj ET
+0.955 0.962 0.972 rg 56.70 289.53 126.81 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 289.53 126.81 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 296.63 Tm (Panel Finish) Tj ET
+0.72 0.74 0.77 RG 0.5 w 183.51 289.53 355.07 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 188.01 296.63 Tm (Pearl \(PF-2530\)) Tj ET
+0.955 0.962 0.972 rg 56.70 270.94 126.81 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 270.94 126.81 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 278.04 Tm (Warranty Tier) Tj ET
+0.72 0.74 0.77 RG 0.5 w 183.51 270.94 355.07 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 188.01 278.04 Tm (60 Months \(SV-2650\)) Tj ET
+0.955 0.962 0.972 rg 56.70 252.35 126.81 18.59 re f
+0.72 0.74 0.77 RG 0.5 w 56.70 252.35 126.81 18.59 re S
+BT 0.10 0.10 0.11 rg /F2 8.8 Tf 1 0 0 1 61.20 259.45 Tm (Rear accessory) Tj ET
+0.72 0.74 0.77 RG 0.5 w 183.51 252.35 355.07 18.59 re S
+BT 0.10 0.10 0.11 rg /F1 8.8 Tf 1 0 0 1 188.01 259.45 Tm (Fibre Bulkhead \(AC-2770\)) Tj ET
+BT 0.42 0.44 0.47 rg /F1 8.8 Tf 1 0 0 1 56.70 231.21 Tm (Questions on combinations that are not shown in this section are handled by the order desk before the order is entered.) Tj ET
+0.72 0.74 0.77 RG 0.6 w 56.70 50.00 m 538.58 50.00 l S
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 56.70 40.00 Tm (Ordering guide  |  Prices and codes subject to change without notice) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 258.25 40.00 Tm (KS-OG-2200-01  Rev B) Tj ET
+BT 0.42 0.44 0.47 rg /F1 7.5 Tf 1 0 0 1 500.22 40.00 Tm (Page 3 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+10 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000287 00000 n 
+0000009675 00000 n 
+0000009829 00000 n 
+0000022147 00000 n 
+0000022301 00000 n 
+0000029861 00000 n 
+0000029958 00000 n 
+0000030061 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+30167
+%%EOF

@@ -1,0 +1,37 @@
+<div #scrollContainer class="chat-window">
+  @let messages = $chatMessages();
+  @let isLoading = $isResponseLoading();
+  @let streamingContent = $streamingContent();
+  @let loadingActivity = $loadingActivity();
+
+  @if (!messages.length && !isLoading) {
+    <div class="empty-state" data-cy="ai-empty-state">
+      <mm-icon [$iconKey]="'mm_ai'" [$iconSize]="'huge'" />
+      <div class="empty-headline">{{ "AI.EMPTY_STATE.GREETING" | libTranslate }}</div>
+      <div class="empty-subtext">{{ "AI.EMPTY_STATE.SUBTITLE" | libTranslate }}</div>
+    </div>
+  }
+  @for (message of messages; track $index) {
+    @if (message.senderType === "revert") {
+      <div class="revert-notice">
+        <mm-icon [$iconKey]="'mm_reset_changes'" [$iconSize]="'small'" />
+        <span>{{ "AI.CHANGES.NOTICE" | libTranslate }}</span>
+      </div>
+    } @else {
+      <mm-chat-bubble
+        [$content]="message.content"
+        [$fileNames]="message.fileNames"
+        [$referencedRules]="message.referencedRules"
+        [class.right]="message.senderType === 'server'"
+      />
+    }
+  }
+  @if (isLoading) {
+    <mm-chat-bubble
+      [$content]="streamingContent ?? loadingActivity ?? ''"
+      [class.right]="true"
+      [$isLoadingResponse]="true"
+      [$glare]="!$streamingIsFinal() && (!!streamingContent || !!loadingActivity)"
+    />
+  }
+</div>

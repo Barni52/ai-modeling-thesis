@@ -1,0 +1,62 @@
+@use "colors" as *;
+@use "constants" as *;
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: $half-space;
+}
+
+.section-empty {
+  opacity: 0.7;
+  font-size: 0.9em;
+}
+
+.structure-row {
+  display: flex;
+  align-items: center;
+  gap: $quarter-space;
+  padding: 2px $half-space;
+  box-shadow: inset 3px 0 0 0 transparent;
+
+  &.added {
+    box-shadow: inset 3px 0 0 0 $positive-color;
+  }
+
+  &.removed {
+    box-shadow: inset 3px 0 0 0 $negative-color;
+
+    .row-name {
+      text-decoration: line-through;
+    }
+  }
+
+  &.changed {
+    box-shadow: inset 3px 0 0 0 $warning-color;
+  }
+
+  &.manual {
+    box-shadow: inset 3px 0 0 0 $info-color;
+  }
+}
+
+.row-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.prop-chip {
+  font-size: 0.85em;
+  background: $warning-color-light;
+  border-radius: $border-radius;
+  padding: 0 $quarter-space;
+  white-space: nowrap;
+}
