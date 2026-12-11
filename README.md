@@ -33,6 +33,10 @@ ai-modeling-thesis/
 | [`test-material`](test-material/) | A mérések szintetikus PDF-jei és előállításuk forrásai. | 7. fejezet, D. melléklet |
 | [`results`](results/) | A hat MCP-futás, a D1 MCP–Playwright összehasonlítás és a TRAVERSE-bemutató eredményei. | 7. fejezet |
 
+## A repó kialakítása
+
+A repó felépítése (a mappaszerkezet, a README-k és az eredmények összefoglaló oldala) AI-asszisztens (Claude) segítségével készült, a szakdolgozathoz már meglévő anyagok átrendezésével. Ez a lépés a forráskód, a tesztanyagok és a mérési adatok tartalmát nem változtatta meg; egyetlen kivétel a TRAVERSE-generátor kimeneti útvonala, amely a repó szerkezetéhez igazodik. Az AI fejlesztés közbeni használatát a dolgozat 3.4. alfejezete írja le.
+
 ## Mi a saját munka?
 
 A saját fejlesztés az `ai.modeling` háttérszolgáltatás és az M.Model Airbe épített AI-panel. A **Merlin Core**, az **M.Model Air** alapalkalmazás és a konfigurátor a CAS Software AG meglévő terméke; ezek nincsenek a repóban. A frontend ezért önmagában nem építhető, a backend pedig futó Merlin Core-t igényel.
