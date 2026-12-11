@@ -4,6 +4,8 @@
 
 Szabó Barnabás BSc szakdolgozatának forráskódja, tesztanyagai és mérési eredményei. Szegedi Tudományegyetem, 2026.
 
+Online: https://github.com/Barni52/ai-modeling-thesis
+
 Az asszisztens természetes nyelvű utasítások és specifikációs dokumentumok (például PDF-ek) alapján hoz létre, kérdez le és módosít valódi Merlin-termékmodelleket. A modellezés eszközhívásokon keresztül történik: a nyelvi modell nem szöveget ír a modellről, hanem a Merlin Core REST API-ján dolgozik, a változások pedig a modellezőben átnézhetők és visszaállíthatók.
 
 ![Az asszisztens fő komponensei és kapcsolatai](docs/architektura.png)
